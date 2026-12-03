@@ -39,57 +39,57 @@ Consumption Bundle,labels,false,Labels
 Consumption Bundle,documentationLabels,false,DocumentationLabels
 Consumption Bundle Reference,ordId,true,string
 Consumption Bundle Reference,defaultEntryPoint,false,string
-API Resource,ordId,true,string
-API Resource,localId,false,string
-API Resource,correlationIds,false,array<string>
-API Resource,title,true,string
-API Resource,shortDescription,true,string
-API Resource,description,true,string
-API Resource,aiHint,false,string
-API Resource,partOfPackage,true,string
-API Resource,partOfGroups,false,array<string>
-API Resource,partOfConsumptionBundles,false,array<ConsumptionBundleReference>
-API Resource,defaultConsumptionBundle,false,string
-API Resource,partOfProducts,false,array<string>
-API Resource,version,true,string
-API Resource,lastUpdate,false,string
-API Resource,abstract,false,boolean
-API Resource,visibility,true,string
-API Resource,releaseStatus,true,string
-API Resource,disabled,false,boolean
-API Resource,minSystemVersion,false,string
-API Resource,relatedApiResources,false,array<RelatedApiResource>
-API Resource,relatedEventResources,false,array<RelatedEventResource>
-API Resource,deprecationDate,false,string
-API Resource,sunsetDate,false,string
-API Resource,successors,false,array<string>
-API Resource,changelogEntries,false,array<ChangelogEntry>
-API Resource,entryPoints,false,array<string>
-API Resource,direction,false,string
-API Resource,apiProtocol,true,string
-API Resource,resourceDefinitions,false,array<ApiResourceDefinition>
-API Resource,implementationStandard,false,string
-API Resource,customImplementationStandard,false,string
-API Resource,customImplementationStandardDescription,false,string
-API Resource,compatibleWith,false,array<ApiCompatibility>
-API Resource,responsible,false,string
-API Resource,supportedUseCases,false,array<string>
-API Resource,usage,false,string
-API Resource,entityTypeMappings,false,array<EntityTypeMapping>
-API Resource,exposedEntityTypes,false,array<ExposedEntityType>
-API Resource,apiResourceLinks,false,array<APIEventResourceLink>
-API Resource,links,false,array<Link>
-API Resource,extensible,false,Extensible
-API Resource,countries,false,array<string>
-API Resource,lineOfBusiness,false,array<string>
-API Resource,industry,false,array<string>
-API Resource,tags,false,array<string>
-API Resource,labels,false,Labels
-API Resource,documentationLabels,false,DocumentationLabels
-API Resource,policyLevel,false,string
-API Resource,customPolicyLevel,false,string
-API Resource,policyLevels,false,array<string>
-API Resource,systemInstanceAware,false,boolean
+Api Resource,ordId,true,string
+Api Resource,localId,false,string
+Api Resource,correlationIds,false,array<string>
+Api Resource,title,true,string
+Api Resource,shortDescription,true,string
+Api Resource,description,true,string
+Api Resource,aiHint,false,string
+Api Resource,partOfPackage,true,string
+Api Resource,partOfGroups,false,array<string>
+Api Resource,partOfConsumptionBundles,false,array<ConsumptionBundleReference>
+Api Resource,defaultConsumptionBundle,false,string
+Api Resource,partOfProducts,false,array<string>
+Api Resource,version,true,string
+Api Resource,lastUpdate,false,string
+Api Resource,abstract,false,boolean
+Api Resource,visibility,true,string
+Api Resource,releaseStatus,true,string
+Api Resource,disabled,false,boolean
+Api Resource,minSystemVersion,false,string
+Api Resource,relatedApiResources,false,array<RelatedApiResource>
+Api Resource,relatedEventResources,false,array<RelatedEventResource>
+Api Resource,deprecationDate,false,string
+Api Resource,sunsetDate,false,string
+Api Resource,successors,false,array<string>
+Api Resource,changelogEntries,false,array<ChangelogEntry>
+Api Resource,entryPoints,false,array<string>
+Api Resource,direction,false,string
+Api Resource,apiProtocol,true,string
+Api Resource,resourceDefinitions,false,array<ApiResourceDefinition>
+Api Resource,implementationStandard,false,string
+Api Resource,customImplementationStandard,false,string
+Api Resource,customImplementationStandardDescription,false,string
+Api Resource,compatibleWith,false,array<ApiCompatibility>
+Api Resource,responsible,false,string
+Api Resource,supportedUseCases,false,array<string>
+Api Resource,usage,false,string
+Api Resource,entityTypeMappings,false,array<EntityTypeMapping>
+Api Resource,exposedEntityTypes,false,array<ExposedEntityType>
+Api Resource,apiResourceLinks,false,array<APIEventResourceLink>
+Api Resource,links,false,array<Link>
+Api Resource,extensible,false,Extensible
+Api Resource,countries,false,array<string>
+Api Resource,lineOfBusiness,false,array<string>
+Api Resource,industry,false,array<string>
+Api Resource,tags,false,array<string>
+Api Resource,labels,false,Labels
+Api Resource,documentationLabels,false,DocumentationLabels
+Api Resource,policyLevel,false,string
+Api Resource,customPolicyLevel,false,string
+Api Resource,policyLevels,false,array<string>
+Api Resource,systemInstanceAware,false,boolean
 Event Resource,ordId,true,string
 Event Resource,localId,false,string
 Event Resource,correlationIds,false,array<string>
@@ -214,13 +214,13 @@ Data Product,policyLevels,false,array<string>
 Data Product,systemInstanceAware,false,boolean
 Data Product Input Port,ordId,true,string
 Data Product Output Port,ordId,true,string
-API Resource Definition,type,true,string
-API Resource Definition,customType,false,string
-API Resource Definition,mediaType,true,string
-API Resource Definition,url,true,string
-API Resource Definition,visibility,false,string
-API Resource Definition,accessStrategies,false,array<AccessStrategy>
-API Resource Definition,purpose,false,string
+Api Resource Definition,type,true,string
+Api Resource Definition,customType,false,string
+Api Resource Definition,mediaType,true,string
+Api Resource Definition,url,true,string
+Api Resource Definition,visibility,false,string
+Api Resource Definition,accessStrategies,false,array<AccessStrategy>
+Api Resource Definition,purpose,false,string
 Event Resource Definition,type,true,string
 Event Resource Definition,customType,false,string
 Event Resource Definition,mediaType,true,string
@@ -266,7 +266,9 @@ Overlay,description,false,string
 Overlay,version,true,string
 Overlay,lastUpdate,false,string
 Overlay,visibility,true,string
+Overlay,purpose,false,string
 Overlay,releaseStatus,true,string
+Overlay,targets,true,array<OverlayResourceTarget>
 Overlay,relatedApiResources,false,array<RelatedApiResource>
 Overlay,relatedEventResources,false,array<RelatedEventResource>
 Overlay,definitions,false,array<OverlayDefinition>
@@ -277,7 +279,12 @@ Overlay Definition,mediaType,true,string
 Overlay Definition,url,true,string
 Overlay Definition,accessStrategies,false,array<AccessStrategy>
 Overlay Definition,visibility,false,string
-Overlay Definition,purpose,false,string
+Overlay Resource Target,ordId,true,string
+Overlay Resource Target,resourceDefinition,true,OverlayTargetResourceDefinition
+Overlay Target Resource Definition,type,true,string
+Overlay Target Resource Definition,mediaType,true,string
+Overlay Target Resource Definition,visibility,true,string
+Overlay Target Resource Definition,purpose,false,string
 Product,ordId,true,string
 Product,correlationIds,false,array<string>
 Product,title,true,string
@@ -364,10 +371,10 @@ Aspect,eventResources,false,array<EventResourceIntegrationAspect>
 Aspect,capabilities,false,array<CapabilityIntegrationAspect>
 Aspect,systemTypes,false,array<SystemTypeIntegrationAspect>
 Aspect,labels,false,Labels
-API Resource Integration Aspect,ordId,true,string
-API Resource Integration Aspect,minVersion,false,string
-API Resource Integration Aspect,subset,false,array<ApiResourceIntegrationAspectSubset>
-API Resource Integration Aspect,labels,false,Labels
+Api Resource Integration Aspect,ordId,true,string
+Api Resource Integration Aspect,minVersion,false,string
+Api Resource Integration Aspect,subset,false,array<ApiResourceIntegrationAspectSubset>
+Api Resource Integration Aspect,labels,false,Labels
 Event Resource Integration Aspect,ordId,true,string
 Event Resource Integration Aspect,minVersion,false,string
 Event Resource Integration Aspect,subset,false,array<EventResourceIntegrationAspectSubset>
@@ -404,9 +411,9 @@ File,mediaType,true,string
 Package Link,type,true,string
 Package Link,customType,false,string
 Package Link,url,true,string
-API and Event Resource Link,type,true,string
-API and Event Resource Link,customType,false,string
-API and Event Resource Link,url,true,string
+Api and Event Resource Link,type,true,string
+Api and Event Resource Link,customType,false,string
+Api and Event Resource Link,url,true,string
 Data Product Link,type,true,string
 Data Product Link,customType,false,string
 Data Product Link,url,true,string
@@ -458,10 +465,10 @@ API Compatibility,ordId,true,string
 API Compatibility,maxVersion,true,string
 Event Compatibility,ordId,true,string
 Event Compatibility,maxVersion,true,string
-API Model Selector (OData),type,true,string
-API Model Selector (OData),entitySetName,true,string
-API Model Selector (JSON Pointer),type,true,string
-API Model Selector (JSON Pointer),jsonPointer,true,string
+Api Model Selector (Odata),type,true,string
+Api Model Selector (Odata),entitySetName,true,string
+Api Model Selector (Json Pointer),type,true,string
+Api Model Selector (Json Pointer),jsonPointer,true,string
 Exposed API Resource,ordId,true,string
 Entity Type Target (ORD ID),ordId,true,string
 Entity Type Target (Correlation Id),correlationId,true,string
@@ -481,19 +488,19 @@ Tombstone,groupId,false,string
 Tombstone,groupTypeId,false,string
 Tombstone,removalDate,true,string
 Tombstone,description,false,string
-ORD Resource (abstract),ordId,true,string
-ORD Resource (abstract),localId,false,string
-ORD Resource (abstract),correlationIds,false,array<string>
-ORD Resource (abstract),title,true,string
-ORD Resource (abstract),shortDescription,false,string
-ORD Resource (abstract),description,true,string
-ORD Resource (abstract),partOfPackage,true,string
-ORD Resource (abstract),partOfGroups,false,array<string>
-ORD Resource (abstract),version,true,string
-ORD Resource (abstract),lastUpdate,false,string
-ORD Resource (abstract),visibility,true,string
-ORD Resource (abstract),releaseStatus,true,string
-ORD Resource (abstract),links,false,array<Link>
-ORD Resource (abstract),tags,false,array<string>
-ORD Resource (abstract),labels,false,Labels
-ORD Resource (abstract),documentationLabels,false,DocumentationLabels
+Ord Resource (abstract),ordId,true,string
+Ord Resource (abstract),localId,false,string
+Ord Resource (abstract),correlationIds,false,array<string>
+Ord Resource (abstract),title,true,string
+Ord Resource (abstract),shortDescription,false,string
+Ord Resource (abstract),description,true,string
+Ord Resource (abstract),partOfPackage,true,string
+Ord Resource (abstract),partOfGroups,false,array<string>
+Ord Resource (abstract),version,true,string
+Ord Resource (abstract),lastUpdate,false,string
+Ord Resource (abstract),visibility,true,string
+Ord Resource (abstract),releaseStatus,true,string
+Ord Resource (abstract),links,false,array<Link>
+Ord Resource (abstract),tags,false,array<string>
+Ord Resource (abstract),labels,false,Labels
+Ord Resource (abstract),documentationLabels,false,DocumentationLabels
