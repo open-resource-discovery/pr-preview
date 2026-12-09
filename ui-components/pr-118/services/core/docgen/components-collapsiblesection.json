@@ -1,0 +1,288 @@
+{
+  "components": {
+    "components-collapsiblesection": {
+      "id": "components-collapsiblesection",
+      "path": "./stories/CollapsibleSection.stories.tsx",
+      "name": "CollapsibleSection",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CollapsibleSection.Root",
+        "exportName": "CollapsibleSection",
+        "filePath": "src/components/collapsible-section/index.ts",
+        "props": {
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS class applied to the element, or a function that\nreturns a class based on the component's state.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CollapsibleSectionRootProps",
+              "fileName": "src/components/collapsible-section/CollapsibleSection.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CollapsibleSectionRootProps",
+                "fileName": "src/components/collapsible-section/CollapsibleSection.tsx"
+              }
+            ]
+          },
+          "bordered": {
+            "name": "bordered",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CollapsibleSectionRootProps",
+              "fileName": "src/components/collapsible-section/CollapsibleSection.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CollapsibleSectionRootProps",
+                "fileName": "src/components/collapsible-section/CollapsibleSection.tsx"
+              }
+            ]
+          },
+          "render": {
+            "name": "render",
+            "required": false,
+            "type": {
+              "name": "ReactElement<unknown, string | JSXElementConstructor<any>> | ComponentRenderFn<HTMLProps, CollapsibleRootState> | undefined"
+            },
+            "description": "Allows you to replace the component's HTML element\nwith a different tag, or compose it with another component.\n\nAccepts a `ReactElement` or a function that returns the element to render.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseUIComponentProps",
+              "fileName": "node_modules/@base-ui/react/internals/types.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/@base-ui/react/internals/types.d.mts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties | ((state: CollapsibleRootState) => CSSProperties | undefined) | undefined"
+            },
+            "description": "Style applied to the element, or a function that\nreturns a style object based on the component's state.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseUIComponentProps",
+              "fileName": "node_modules/@base-ui/react/internals/types.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/@base-ui/react/internals/types.d.mts"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the collapsible panel is currently open.\n\nTo render an uncontrolled collapsible, use the `defaultOpen` prop instead.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CollapsibleRootProps",
+              "fileName": "node_modules/@base-ui/react/collapsible/root/CollapsibleRoot.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "CollapsibleRootProps",
+                "fileName": "node_modules/@base-ui/react/collapsible/root/CollapsibleRoot.d.mts"
+              }
+            ]
+          },
+          "defaultOpen": {
+            "name": "defaultOpen",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the collapsible panel is initially open.\n\nTo render a controlled collapsible, use the `open` prop instead.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "CollapsibleRootProps",
+              "fileName": "node_modules/@base-ui/react/collapsible/root/CollapsibleRoot.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "CollapsibleRootProps",
+                "fileName": "node_modules/@base-ui/react/collapsible/root/CollapsibleRoot.d.mts"
+              }
+            ]
+          },
+          "onOpenChange": {
+            "name": "onOpenChange",
+            "required": false,
+            "type": {
+              "name": "(open: boolean, eventDetails: CollapsibleRootChangeEventDetails) => void"
+            },
+            "description": "Event handler called when the panel is opened or closed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CollapsibleRootProps",
+              "fileName": "node_modules/@base-ui/react/collapsible/root/CollapsibleRoot.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "CollapsibleRootProps",
+                "fileName": "node_modules/@base-ui/react/collapsible/root/CollapsibleRoot.d.mts"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the component should ignore user interaction.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "CollapsibleRootProps",
+              "fileName": "node_modules/@base-ui/react/collapsible/root/CollapsibleRoot.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "CollapsibleRootProps",
+                "fileName": "node_modules/@base-ui/react/collapsible/root/CollapsibleRoot.d.mts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "className": {
+          "name": "className",
+          "description": "CSS class applied to the element, or a function that\nreturns a class based on the component's state.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "bordered": {
+          "name": "bordered",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "render": {
+          "name": "render",
+          "description": "Allows you to replace the component's HTML element\nwith a different tag, or compose it with another component.\n\nAccepts a `ReactElement` or a function that returns the element to render.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactElement<unknown, string | JSXElementConstructor<any>> | ComponentRenderFn<HTMLProps, CollapsibleRootState> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactElement<unknown, string | JSXElementConstructor<any>> | ComponentRenderFn<HTMLProps, CollapsibleRootState> | undefined"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the element, or a function that\nreturns a style object based on the component's state.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties | ((state: CollapsibleRootState) => CSSProperties | undefined) | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties | ((state: CollapsibleRootState) => CSSProperties | undefined) | undefined"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "Whether the collapsible panel is currently open.\n\nTo render an uncontrolled collapsible, use the `defaultOpen` prop instead.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "defaultOpen": {
+          "name": "defaultOpen",
+          "description": "Whether the collapsible panel is initially open.\n\nTo render a controlled collapsible, use the `open` prop instead.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onOpenChange": {
+          "name": "onOpenChange",
+          "description": "Event handler called when the panel is opened or closed.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(open: boolean, eventDetails: CollapsibleRootChangeEventDetails) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(open: boolean, eventDetails: CollapsibleRootChangeEventDetails) => void"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Whether the component should ignore user interaction.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}
