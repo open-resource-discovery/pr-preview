@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-textarea": {
+      "id": "components-textarea",
+      "path": "./stories/Textarea.stories.tsx",
+      "name": "Textarea",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Textarea",
+        "exportName": "Textarea",
+        "filePath": "src/components/textarea/index.ts",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}
