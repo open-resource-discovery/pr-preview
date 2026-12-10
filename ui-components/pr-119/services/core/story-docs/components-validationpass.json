@@ -1,0 +1,37 @@
+{
+  "components": {
+    "components-validationpass": {
+      "id": "components-validationpass",
+      "name": "ValidationPass",
+      "path": "./stories/ValidationPass.stories.tsx",
+      "import": "import { ValidationPass } from '@open-resource-discovery/ui-components';",
+      "stories": {
+        "components-validationpass--default": {
+          "id": "components-validationpass--default",
+          "name": "Default",
+          "snippet": "const Default = () => <ValidationPass />;",
+          "template": [
+            "const Default = () => <ValidationPass />;"
+          ]
+        },
+        "components-validationpass--with-suffix": {
+          "id": "components-validationpass--with-suffix",
+          "name": "With Suffix",
+          "snippet": "const WithSuffix = () => (\n  <ValidationPass title=\"Agent card is valid\" suffix=\" (v0.3)\" />\n);",
+          "template": [
+            "const WithSuffix = () => (\n  <ValidationPass title=\"Agent card is valid\" suffix=\" (v0.3)\" />\n);"
+          ]
+        },
+        "components-validationpass--in-panel": {
+          "id": "components-validationpass--in-panel",
+          "name": "In Panel",
+          "snippet": "const InPanel = () => (\n  <div style={{ width: 480, height: 360, border: \"1px solid var(--color-border)\", borderRadius: 8 }}>\n    <div className=\"flex h-full w-full items-center justify-center p-4\">\n      <ValidationPass title=\"Agent card is valid\" suffix=\" (v0.3)\" />\n    </div>\n  </div>\n);",
+          "template": [
+            "const InPanel = () => (\n  <div style={{ width: 480, height: 360, border: \"1px solid var(--color-border)\", borderRadius: 8 }}>\n    <div className=\"flex h-full w-full items-center justify-center p-4\">\n      <ValidationPass title=\"Agent card is valid\" suffix=\" (v0.3)\" />\n    </div>\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
