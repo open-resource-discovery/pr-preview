@@ -1,0 +1,30 @@
+{
+  "components": {
+    "styleguide-colours": {
+      "id": "styleguide-colours",
+      "name": "Page",
+      "path": "./stories/Colours.stories.tsx",
+      "import": "import { Page } from '@open-resource-discovery/ui-components';",
+      "stories": {
+        "styleguide-colours--default": {
+          "id": "styleguide-colours--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Page />;",
+          "template": [
+            "const Default = () => <Page",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

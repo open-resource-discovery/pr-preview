@@ -1,0 +1,229 @@
+{
+  "components": {
+    "metadata-ui-entitygrid": {
+      "id": "metadata-ui-entitygrid",
+      "path": "./stories/EntityGrid.stories.tsx",
+      "name": "EntityGrid",
+      "description": "A responsive collection of entity cards with an optional count header and empty state.\nGeneric over the item type. When `items` is empty it renders the caller-provided `empty`\nnode (typically an `EmptyState`); otherwise it lays items out in an auto-filling grid\nwith `role=\"list\"` semantics.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "EntityGrid",
+        "exportName": "EntityGrid",
+        "filePath": "src/components/entity-grid/index.ts",
+        "props": {
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "Resource[]",
+              "element": {
+                "name": "Resource"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "EntityGridProps",
+              "fileName": "src/components/entity-grid/EntityGrid.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EntityGridProps",
+                "fileName": "src/components/entity-grid/EntityGrid.tsx"
+              }
+            ]
+          },
+          "renderItem": {
+            "name": "renderItem",
+            "required": false,
+            "type": {
+              "name": "(item: Resource, index: number) => ReactNode"
+            },
+            "description": "Renders each item. Alternative to passing pre-rendered `children`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "EntityGridProps",
+              "fileName": "src/components/entity-grid/EntityGrid.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EntityGridProps",
+                "fileName": "src/components/entity-grid/EntityGrid.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Pre-rendered items, used when `renderItem` is not supplied.",
+            "defaultValue": null,
+            "parent": {
+              "name": "EntityGridProps",
+              "fileName": "src/components/entity-grid/EntityGrid.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EntityGridProps",
+                "fileName": "src/components/entity-grid/EntityGrid.tsx"
+              }
+            ]
+          },
+          "renderCount": {
+            "name": "renderCount",
+            "required": false,
+            "type": {
+              "name": "(count: number) => ReactNode"
+            },
+            "description": "Header slot receiving the item count. Caller formats the number/label (no default text).",
+            "defaultValue": null,
+            "parent": {
+              "name": "EntityGridProps",
+              "fileName": "src/components/entity-grid/EntityGrid.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EntityGridProps",
+                "fileName": "src/components/entity-grid/EntityGrid.tsx"
+              }
+            ]
+          },
+          "empty": {
+            "name": "empty",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Rendered when `items` is empty. Pass an `<EmptyState />` (or any node).",
+            "defaultValue": null,
+            "parent": {
+              "name": "EntityGridProps",
+              "fileName": "src/components/entity-grid/EntityGrid.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EntityGridProps",
+                "fileName": "src/components/entity-grid/EntityGrid.tsx"
+              }
+            ]
+          },
+          "minColumnWidth": {
+            "name": "minColumnWidth",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Minimum column width for the responsive auto-fill grid. Default \"16rem\".",
+            "defaultValue": {
+              "value": "\"16rem\""
+            },
+            "parent": {
+              "name": "EntityGridProps",
+              "fileName": "src/components/entity-grid/EntityGrid.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EntityGridProps",
+                "fileName": "src/components/entity-grid/EntityGrid.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "items": {
+          "name": "items",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "Resource[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "Resource"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "Resource[]"
+            }
+          }
+        },
+        "renderItem": {
+          "name": "renderItem",
+          "description": "Renders each item. Alternative to passing pre-rendered `children`.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(item: Resource, index: number) => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "(item: Resource, index: number) => ReactNode"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Pre-rendered items, used when `renderItem` is not supplied.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "renderCount": {
+          "name": "renderCount",
+          "description": "Header slot receiving the item count. Caller formats the number/label (no default text).",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(count: number) => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "(count: number) => ReactNode"
+            }
+          }
+        },
+        "empty": {
+          "name": "empty",
+          "description": "Rendered when `items` is empty. Pass an `<EmptyState />` (or any node).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "minColumnWidth": {
+          "name": "minColumnWidth",
+          "description": "Minimum column width for the responsive auto-fill grid. Default \"16rem\".",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"16rem\""
+            }
+          }
+        }
+      }
+    }
+  }
+}
