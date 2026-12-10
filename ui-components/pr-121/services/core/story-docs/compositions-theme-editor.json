@@ -1,0 +1,21 @@
+{
+  "components": {
+    "compositions-theme-editor": {
+      "id": "compositions-theme-editor",
+      "name": "ThemeEditor",
+      "path": "./stories/ThemeEditor.stories.tsx",
+      "import": "import {\n  Avatar,\n  Badge,\n  Breadcrumbs,\n  Button,\n  Card,\n  Checkbox,\n  CodeBlock,\n  CopyButton,\n  Dialog,\n  EmptyState,\n  EntityCard,\n  EntityGrid,\n  ExternalLinkButton,\n  Field,\n  HttpLogEntry,\n  InfoCard,\n  Input,\n  LinkButton,\n  MarkdownText,\n  MetricCard,\n  PasswordInput,\n  Progress,\n  Separator,\n  Sheet,\n  SimpleCombobox,\n  SimpleSelect,\n  Spinner,\n  StatusBadge,\n  Switch,\n  Tabs,\n  Textarea,\n  ThemeRoot,\n  Tooltip,\n  ValidationEntry,\n  ValidationPass,\n} from '@open-resource-discovery/ui-components';",
+      "stories": {
+        "compositions-theme-editor--default": {
+          "id": "compositions-theme-editor--default",
+          "name": "Default",
+          "snippet": "const Default = () => <ThemeEditorComposition />;",
+          "template": [
+            "const Default = () => <ThemeEditorComposition />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
