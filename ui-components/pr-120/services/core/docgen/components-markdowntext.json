@@ -1,0 +1,115 @@
+{
+  "components": {
+    "components-markdowntext": {
+      "id": "components-markdowntext",
+      "path": "./stories/MarkdownText.stories.tsx",
+      "name": "MarkdownText",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MarkdownText",
+        "exportName": "MarkdownText",
+        "filePath": "src/components/markdown-text/index.ts",
+        "props": {
+          "text": {
+            "name": "text",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MarkdownTextProps",
+              "fileName": "src/components/markdown-text/MarkdownText.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MarkdownTextProps",
+                "fileName": "src/components/markdown-text/MarkdownText.tsx"
+              }
+            ]
+          },
+          "clampLines": {
+            "name": "clampLines",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MarkdownTextProps",
+              "fileName": "src/components/markdown-text/MarkdownText.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MarkdownTextProps",
+                "fileName": "src/components/markdown-text/MarkdownText.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MarkdownTextProps",
+              "fileName": "src/components/markdown-text/MarkdownText.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MarkdownTextProps",
+                "fileName": "src/components/markdown-text/MarkdownText.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "text": {
+          "name": "text",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "clampLines": {
+          "name": "clampLines",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

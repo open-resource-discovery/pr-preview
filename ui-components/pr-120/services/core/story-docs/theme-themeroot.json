@@ -1,0 +1,79 @@
+{
+  "components": {
+    "theme-themeroot": {
+      "id": "theme-themeroot",
+      "name": "ThemeRoot",
+      "path": "./stories/ThemeRoot.stories.tsx",
+      "import": "import { ThemeRoot } from '@open-resource-discovery/ui-components';",
+      "stories": {
+        "theme-themeroot--light": {
+          "id": "theme-themeroot--light",
+          "name": "Light",
+          "snippet": "const Light = () => (\n  <ThemeRoot defaultTheme=\"light\">\n    <div className=\"p-8 bg-background text-foreground\">\n      <h1 className=\"text-2xl font-bold text-primary\">ORD UI</h1>\n      <p className=\"text-muted-foreground mt-2\">\n        A component library for Open Resource Discovery.\n      </p>\n    </div>\n  </ThemeRoot>\n);",
+          "template": [
+            "const Light = () => (\n  <ThemeRoot",
+            {
+              "kind": "attr",
+              "arg": "defaultTheme",
+              "text": " defaultTheme=\"light\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "defaultTheme",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <div className=\"p-8 bg-background text-foreground\">\n      <h1 className=\"text-2xl font-bold text-primary\">ORD UI</h1>\n      <p className=\"text-muted-foreground mt-2\">\n        A component library for Open Resource Discovery.\n      </p>\n    </div>",
+              "space": "\n    "
+            },
+            "\n  </ThemeRoot>\n);"
+          ]
+        },
+        "theme-themeroot--dark": {
+          "id": "theme-themeroot--dark",
+          "name": "Dark",
+          "snippet": "const Dark = () => (\n  <ThemeRoot defaultTheme=\"dark\">\n    <div className=\"p-8 bg-background text-foreground\">\n      <h1 className=\"text-2xl font-bold text-primary\">ORD UI</h1>\n      <p className=\"text-muted-foreground mt-2\">\n        A component library for Open Resource Discovery.\n      </p>\n    </div>\n  </ThemeRoot>\n);",
+          "template": [
+            "const Dark = () => (\n  <ThemeRoot",
+            {
+              "kind": "attr",
+              "arg": "defaultTheme",
+              "text": " defaultTheme=\"dark\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "defaultTheme",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <div className=\"p-8 bg-background text-foreground\">\n      <h1 className=\"text-2xl font-bold text-primary\">ORD UI</h1>\n      <p className=\"text-muted-foreground mt-2\">\n        A component library for Open Resource Discovery.\n      </p>\n    </div>",
+              "space": "\n    "
+            },
+            "\n  </ThemeRoot>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
