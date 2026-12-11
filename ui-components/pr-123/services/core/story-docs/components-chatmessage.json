@@ -1,0 +1,125 @@
+{
+  "components": {
+    "components-chatmessage": {
+      "id": "components-chatmessage",
+      "name": "ChatMessage",
+      "path": "./stories/ChatMessage.stories.tsx",
+      "import": "import { Badge, ChatMessage } from '@open-resource-discovery/ui-components';",
+      "stories": {
+        "components-chatmessage--user-message": {
+          "id": "components-chatmessage--user-message",
+          "name": "User Message",
+          "snippet": "const UserMessage = () => (\n  <ChatMessage role=\"user\" timestamp={new Date()}>\n    <p>Hello! Can you help me with my project?</p>\n  </ChatMessage>\n);",
+          "template": [
+            "const UserMessage = () => (\n  <ChatMessage",
+            {
+              "kind": "attr",
+              "arg": "role",
+              "text": " role=\"user\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "timestamp",
+              "text": " timestamp={new Date()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "role",
+                "timestamp",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <p>Hello! Can you help me with my project?</p>",
+              "space": "\n    "
+            },
+            "\n  </ChatMessage>\n);"
+          ]
+        },
+        "components-chatmessage--agent-message": {
+          "id": "components-chatmessage--agent-message",
+          "name": "Agent Message",
+          "snippet": "const AgentMessage = () => (\n  <ChatMessage role=\"agent\" timestamp={new Date()}>\n    <p>Of course! I'd be happy to help. What are you working on?</p>\n  </ChatMessage>\n);",
+          "template": [
+            "const AgentMessage = () => (\n  <ChatMessage",
+            {
+              "kind": "attr",
+              "arg": "role",
+              "text": " role=\"agent\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "timestamp",
+              "text": " timestamp={new Date()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "role",
+                "timestamp",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <p>Of course! I'd be happy to help. What are you working on?</p>",
+              "space": "\n    "
+            },
+            "\n  </ChatMessage>\n);"
+          ]
+        },
+        "components-chatmessage--with-icons": {
+          "id": "components-chatmessage--with-icons",
+          "name": "With Icons",
+          "snippet": "const WithIcons = () => (\n  <div className=\"flex flex-col gap-3\">\n    <ChatMessage role=\"user\" icon={UserIcon} timestamp={new Date(Date.now() - 60000)}>\n      <p>What's the weather like today?</p>\n    </ChatMessage>\n    <ChatMessage role=\"agent\" icon={BotIcon} timestamp={new Date()}>\n      <p>It's 22°C and sunny with light winds from the west.</p>\n    </ChatMessage>\n  </div>\n);",
+          "template": [
+            "const WithIcons = () => (\n  <div className=\"flex flex-col gap-3\">\n    <ChatMessage role=\"user\" icon={UserIcon} timestamp={new Date(Date.now() - 60000)}>\n      <p>What's the weather like today?</p>\n    </ChatMessage>\n    <ChatMessage role=\"agent\" icon={BotIcon} timestamp={new Date()}>\n      <p>It's 22°C and sunny with light winds from the west.</p>\n    </ChatMessage>\n  </div>\n);"
+          ]
+        },
+        "components-chatmessage--with-actions": {
+          "id": "components-chatmessage--with-actions",
+          "name": "With Actions",
+          "snippet": "const WithActions = () => (\n  <div className=\"flex flex-col gap-3\">\n    <ChatMessage\n      role=\"user\"\n      icon={UserIcon}\n      timestamp={new Date(Date.now() - 60000)}\n      onCopy={() => console.log('Copy user message')}\n      onRetry={() => console.log('Retry message')}\n    >\n      <p>What's the weather like today?</p>\n    </ChatMessage>\n    <ChatMessage\n      role=\"agent\"\n      icon={BotIcon}\n      timestamp={new Date()}\n      onCopy={() => console.log('Copy agent message')}\n    >\n      <p>It's 22°C and sunny with light winds from the west. No umbrella needed!</p>\n    </ChatMessage>\n  </div>\n);",
+          "template": [
+            "const WithActions = () => (\n  <div className=\"flex flex-col gap-3\">\n    <ChatMessage\n      role=\"user\"\n      icon={UserIcon}\n      timestamp={new Date(Date.now() - 60000)}\n      onCopy={() => console.log('Copy user message')}\n      onRetry={() => console.log('Retry message')}\n    >\n      <p>What's the weather like today?</p>\n    </ChatMessage>\n    <ChatMessage\n      role=\"agent\"\n      icon={BotIcon}\n      timestamp={new Date()}\n      onCopy={() => console.log('Copy agent message')}\n    >\n      <p>It's 22°C and sunny with light winds from the west. No umbrella needed!</p>\n    </ChatMessage>\n  </div>\n);"
+          ]
+        },
+        "components-chatmessage--conversation": {
+          "id": "components-chatmessage--conversation",
+          "name": "Conversation",
+          "snippet": "const Conversation = () => (\n  <div className=\"flex flex-col gap-3\">\n    <ChatMessage role=\"user\" timestamp={new Date(Date.now() - 120000)} onCopy={() => {}} onRetry={() => {}}>\n      <p>What's the weather like today?</p>\n    </ChatMessage>\n    <ChatMessage role=\"agent\" timestamp={new Date(Date.now() - 60000)} onCopy={() => {}}>\n      <p>Based on the current data, it's 22°C and sunny with light winds from the west.</p>\n    </ChatMessage>\n    <ChatMessage role=\"user\" timestamp={new Date(Date.now() - 30000)} onCopy={() => {}} onRetry={() => {}}>\n      <p>Thanks! Should I bring an umbrella?</p>\n    </ChatMessage>\n    <ChatMessage role=\"agent\" timestamp={new Date()} onCopy={() => {}}>\n      <p>No umbrella needed today! The forecast shows clear skies through the evening.</p>\n    </ChatMessage>\n  </div>\n);",
+          "template": [
+            "const Conversation = () => (\n  <div className=\"flex flex-col gap-3\">\n    <ChatMessage role=\"user\" timestamp={new Date(Date.now() - 120000)} onCopy={() => {}} onRetry={() => {}}>\n      <p>What's the weather like today?</p>\n    </ChatMessage>\n    <ChatMessage role=\"agent\" timestamp={new Date(Date.now() - 60000)} onCopy={() => {}}>\n      <p>Based on the current data, it's 22°C and sunny with light winds from the west.</p>\n    </ChatMessage>\n    <ChatMessage role=\"user\" timestamp={new Date(Date.now() - 30000)} onCopy={() => {}} onRetry={() => {}}>\n      <p>Thanks! Should I bring an umbrella?</p>\n    </ChatMessage>\n    <ChatMessage role=\"agent\" timestamp={new Date()} onCopy={() => {}}>\n      <p>No umbrella needed today! The forecast shows clear skies through the evening.</p>\n    </ChatMessage>\n  </div>\n);"
+          ]
+        },
+        "components-chatmessage--with-status": {
+          "id": "components-chatmessage--with-status",
+          "name": "With Status",
+          "snippet": "const WithStatus = () => (\n  <div className=\"flex flex-col gap-3\">\n    <ChatMessage\n      role=\"agent\"\n      icon={BotIcon}\n      timestamp={new Date()}\n      onCopy={() => {}}\n      status={<Badge variant=\"success\" size=\"sm\">Compliant</Badge>}\n    >\n      <p>The response has been validated against the A2A protocol specification.</p>\n    </ChatMessage>\n    <ChatMessage\n      role=\"agent\"\n      icon={BotIcon}\n      timestamp={new Date()}\n      onCopy={() => {}}\n      status={\n        <>\n          <Badge variant=\"warning\" size=\"sm\">Non-compliant</Badge>\n          <Badge variant=\"outline\" size=\"sm\">2 issues</Badge>\n        </>\n      }\n    >\n      <p>The response had some protocol validation issues.</p>\n    </ChatMessage>\n  </div>\n);",
+          "template": [
+            "const WithStatus = () => (\n  <div className=\"flex flex-col gap-3\">\n    <ChatMessage\n      role=\"agent\"\n      icon={BotIcon}\n      timestamp={new Date()}\n      onCopy={() => {}}\n      status={<Badge variant=\"success\" size=\"sm\">Compliant</Badge>}\n    >\n      <p>The response has been validated against the A2A protocol specification.</p>\n    </ChatMessage>\n    <ChatMessage\n      role=\"agent\"\n      icon={BotIcon}\n      timestamp={new Date()}\n      onCopy={() => {}}\n      status={\n        <>\n          <Badge variant=\"warning\" size=\"sm\">Non-compliant</Badge>\n          <Badge variant=\"outline\" size=\"sm\">2 issues</Badge>\n        </>\n      }\n    >\n      <p>The response had some protocol validation issues.</p>\n    </ChatMessage>\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

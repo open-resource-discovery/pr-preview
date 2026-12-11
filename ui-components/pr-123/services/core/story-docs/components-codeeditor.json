@@ -1,0 +1,37 @@
+{
+  "components": {
+    "components-codeeditor": {
+      "id": "components-codeeditor",
+      "name": "CodeEditor",
+      "path": "./stories/CodeEditor.stories.tsx",
+      "import": "import { CodeEditor } from '@open-resource-discovery/ui-components';",
+      "stories": {
+        "components-codeeditor--default": {
+          "id": "components-codeeditor--default",
+          "name": "Default",
+          "snippet": "const Default = () => <ControlledEditor />;",
+          "template": [
+            "const Default = () => <ControlledEditor />;"
+          ]
+        },
+        "components-codeeditor--read-only": {
+          "id": "components-codeeditor--read-only",
+          "name": "Read Only",
+          "snippet": "const ReadOnly = () => <ControlledEditor readOnly />;",
+          "template": [
+            "const ReadOnly = () => <ControlledEditor readOnly />;"
+          ]
+        },
+        "components-codeeditor--no-toolbar": {
+          "id": "components-codeeditor--no-toolbar",
+          "name": "No Toolbar",
+          "snippet": "const NoToolbar = () => <ControlledEditor showToolbar={false} />;",
+          "template": [
+            "const NoToolbar = () => <ControlledEditor showToolbar={false} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
