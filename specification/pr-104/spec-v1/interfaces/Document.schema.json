@@ -4688,7 +4688,7 @@
           "type": "array",
           "x-feature-status": "beta",
           "x-introduced-in-version": "1.18.0",
-          "description": "Optional list of machine-readable definitions that describe protocol-independent aspects of this Agent, such as business KPIs or test cases.\nEvery entry MUST describe the same Agent; different definition types MAY describe complementary aspects of that Agent.\nThe same definition type MUST NOT be provided more than once, except with a different visibility.\n\nA2A Agent Cards describe the interaction API and MUST be provided through the exposed API Resource's `resourceDefinitions`, not through `Agent.definitions`.\nThe Agent references that API Resource through `exposedApiResources`.\n\nIf pre-delivered definitions are added or changed, the Agent's `version` MUST be incremented.\nAn ORD aggregator MAY only (re)fetch pre-delivered definitions again when the `version` was incremented.\nRuntime customizations MUST update `lastUpdate` and MUST NOT increment `version`, except that a SemVer build-metadata suffix MAY be added or incremented.\nSee [Versioning and Lifecycle](../concepts/versioning-and-lifecycle.md#the-version-field).",
+          "description": "Optional list of machine-readable definitions that describe the Agent itself, independently of its exposed API protocols.\nAll entries MUST describe the same Agent; different types MAY provide complementary information.\nThe combination of `type` and effective `visibility` MUST be unique within the list.\n\nA2A Agent Cards MUST be provided through the exposed API Resource's `resourceDefinitions`.\n\nChanges to pre-delivered definitions MUST increment the Agent's `version`.\nRuntime customizations follow [Versioning and Lifecycle](../concepts/versioning-and-lifecycle.md#the-version-field).",
           "items": {
             "$ref": "#/definitions/AgentDefinition"
           }
@@ -4741,15 +4741,14 @@
       "x-feature-status": "beta",
       "x-introduced-in-version": "1.18.0",
       "x-ums-type": "custom",
-      "description": "Link and categorization of a machine-readable definition of a protocol-independent aspect of an Agent.\nDefinition types identify the specification of the linked artifact; ORD does not standardize the artifact's content.\nA2A Agent Cards belong to the exposed API Resource's `resourceDefinitions`.",
+      "description": "Reference to machine-readable information describing the Agent itself, independently of its exposed API protocols.",
       "properties": {
         "type": {
           "type": "string",
-          "description": "Type of the Agent definition.\nMUST be a valid [Specification ID](../concepts/identifiers.md#specification-id).\nThe examples illustrate proposed SAP-internal definition specifications, not ORD-standardized definition types.",
+          "description": "MUST be a valid [Specification ID](../concepts/identifiers.md#specification-id) identifying the Agent definition format.",
           "pattern": "^([a-z0-9]+(?:[.][a-z0-9]+)*):([a-zA-Z0-9._\\-]+):(v0|v[1-9][0-9]*)$",
           "examples": [
-            "sap.ai:business-kpis:v1",
-            "sap.ai:test-cases:v1"
+            "sap.ai:business-kpis:v1"
           ]
         },
         "mediaType": {
@@ -4767,8 +4766,7 @@
           "format": "uri-reference",
           "description": "[URL reference](https://tools.ietf.org/html/rfc3986#section-4.1) (URL or relative reference) to the resource definition file.\n\nIt is RECOMMENDED to provide a relative URL.\nIf relative, it is resolved against the ORD Document's root [`baseUrl`](#ord-document_baseurl) (the ORD provider base URL).",
           "examples": [
-            "/agents/fulfillment/business-kpis.json",
-            "/agents/fulfillment/test-cases.json"
+            "/agents/fulfillment/business-kpis.json"
           ]
         },
         "accessStrategies": {
