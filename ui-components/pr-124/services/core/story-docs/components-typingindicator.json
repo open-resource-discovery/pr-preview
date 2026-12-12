@@ -1,0 +1,38 @@
+{
+  "components": {
+    "components-typingindicator": {
+      "id": "components-typingindicator",
+      "name": "TypingIndicator",
+      "path": "./stories/TypingIndicator.stories.tsx",
+      "import": "import { TypingIndicator } from '@open-resource-discovery/ui-components';",
+      "stories": {
+        "components-typingindicator--default": {
+          "id": "components-typingindicator--default",
+          "name": "Default",
+          "snippet": "const Default = () => <TypingIndicator />;",
+          "template": [
+            "const Default = () => <TypingIndicator",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-typingindicator--in-context": {
+          "id": "components-typingindicator--in-context",
+          "name": "In Context",
+          "snippet": "const InContext = () => (\n  <div className=\"flex flex-col gap-2\" style={{ width: \"100%\", maxWidth: 300 }}>\n    <div className=\"mr-auto max-w-[85%] rounded-2xl rounded-bl-sm bg-muted px-4 py-2 text-sm\">\n      Let me think about that...\n    </div>\n    <TypingIndicator />\n  </div>\n);",
+          "template": [
+            "const InContext = () => (\n  <div className=\"flex flex-col gap-2\" style={{ width: \"100%\", maxWidth: 300 }}>\n    <div className=\"mr-auto max-w-[85%] rounded-2xl rounded-bl-sm bg-muted px-4 py-2 text-sm\">\n      Let me think about that...\n    </div>\n    <TypingIndicator />\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
