@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-combobox": {
+      "id": "components-combobox",
+      "path": "./stories/Combobox.stories.tsx",
+      "name": "Combobox.Root",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Combobox.Root",
+        "exportName": "Combobox",
+        "filePath": "src/components/combobox/index.ts",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}
