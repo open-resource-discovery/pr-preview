@@ -1,1 +1,0 @@
-import{t as e}from"./iframe-023-IVOJ.js";e();
