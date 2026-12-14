@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">6/48 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">41/48 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">7/48 without API description</a><span class="filter-pill ok" aria-disabled="true">199 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">1/199 incomplete snippets</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">6/48 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">41/48 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">6/48 without API description</a><span class="filter-pill ok" aria-disabled="true">199 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">1/199 incomplete snippets</a></div>
   </div>
 </header>
 <main>
@@ -2992,7 +2992,7 @@ style?: CSSProperties | ((state: CollapsibleRootState) =&gt; CSSProperties | und
   has-info
   no-story-error
   no-story-warning
-  missing-api
+  
   no-doc-error"
   role="listitem"
   aria-label="Combobox.Root">
@@ -3000,7 +3000,7 @@ style?: CSSProperties | ((state: CollapsibleRootState) =&gt; CSSProperties | und
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Combobox.Root</h2>
       <div class="badges">
-        <span class="badge">no API description</span>
+        <label for="c-11-components-combobox-props" class="badge ok as-toggle">38 prop types</label>
         <label for="c-11-components-combobox-info" class="badge info as-toggle">1 info</label>
         <label for="c-11-components-combobox-stories" class="badge ok as-toggle">3 stories</label>
         
@@ -3019,7 +3019,7 @@ style?: CSSProperties | ((state: CollapsibleRootState) =&gt; CSSProperties | und
   <input id="c-11-components-combobox-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  
+  <input id="c-11-components-combobox-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -3032,6 +3032,254 @@ style?: CSSProperties | ((state: CollapsibleRootState) =&gt; CSSProperties | und
     </div>
         </div>
     
+        <div class="panel panel-props">
+          <div class="note ok">
+            <div class="row">
+              <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
+              <span class="badge ok">38 prop types</span>
+            </div>
+            <pre><code>Component: src/components/combobox/index.ts::Combobox</code></pre>
+            <pre><code>Props:</code></pre>
+            <pre><code>/**
+ * A ref to imperative actions.
+ * - `unmount`: Ends the closing phase of the combobox after an externally controlled closing animation finishes.
+ * Call `preventUnmountOnClose()` in `onOpenChange` first, otherwise the combobox completes closing on its own.
+ * Whether it leaves the DOM is decided by `keepMounted` on the portal.
+ * - `close`: Closes the combobox imperatively when called.
+ */
+actionsRef?: RefObject&lt;Actions | null&gt;
+
+/**
+ * Provides a hint to the browser for autofill.
+ */
+autoComplete?: string
+
+/**
+ * Whether the first matching item is highlighted automatically while filtering.
+ */
+autoHighlight?: boolean = false
+
+children?: ReactNode
+
+/**
+ * The uncontrolled input value when initially rendered.
+ * 
+ * To render a controlled input, use the `inputValue` prop instead.
+ */
+defaultInputValue?: string | number | readonly string[] | undefined
+
+/**
+ * Whether the popup is initially open.
+ * 
+ * To render a controlled popup, use the `open` prop instead.
+ */
+defaultOpen?: boolean = false
+
+/**
+ * The uncontrolled selected value of the combobox when it&#39;s initially rendered.
+ * 
+ * To render a controlled combobox, use the `value` prop instead.
+ */
+defaultValue?: unknown
+
+/**
+ * Whether the component should ignore user interaction.
+ */
+disabled?: boolean = false
+
+/**
+ * Filter function used to match items vs input query.
+ * Receives the source item, which is the derived value&#39;s item when `items` is a `createItems()`
+ * collection, and the item itself otherwise.
+ */
+filter?: ((item: unknown, query: string, itemToString?: ((item: unknown) =&gt; string) | undefined) =&gt; boolean) | null | undefined
+
+/**
+ * Filtered items to display in the list.
+ * When provided, the list uses these items instead of filtering the `items` prop internally.
+ * When `items` is also provided, this array must preserve its flat or grouped structure.
+ * With a `createItems()` collection, pass source items rather than derived values.
+ * Nullish entries are not supported, as in `items`.
+ * Use when you want to control filtering logic externally with the `useFilter()` hook.
+ */
+filteredItems?: readonly unknown[] | readonly Group&lt;unknown&gt;[] | undefined
+
+/**
+ * Identifies the form that owns the internal input.
+ * Useful when the combobox is rendered outside the form.
+ */
+form?: string
+
+/**
+ * Whether list items are presented in a grid layout.
+ * When enabled, arrow keys navigate across rows and columns inferred from DOM rows.
+ */
+grid?: boolean = false
+
+/**
+ * Whether moving the pointer over items should highlight them.
+ * Disabling this prop allows CSS `:hover` to be differentiated from the `:focus` (`data-highlighted`) state.
+ */
+highlightItemOnHover?: boolean = true
+
+/**
+ * The id of the component.
+ */
+id?: string
+
+/**
+ * Whether the list is rendered inline without using the component&#39;s own popup.
+ * 
+ * Specify `open` unconditionally in conjunction with this prop so the list is considered
+ * visible: `&lt;Combobox.Root inline open&gt;`
+ * 
+ * In a `Combobox.Root` &gt; `Dialog.Root` composition, bind the Combobox&#39;s `open` and
+ * `onOpenChange` props to the `Dialog`&#39;s `open` and `onOpenChange` state instead so the
+ * component resets its transient state (filter query, highlighted item, and input value) when
+ * the dialog closes.
+ */
+inline?: boolean = false
+
+/**
+ * A ref to the hidden input element.
+ */
+inputRef?: Ref&lt;HTMLInputElement&gt; | undefined
+
+/**
+ * The input value of the combobox. Use when controlled.
+ */
+inputValue?: string | number | readonly string[] | undefined
+
+/**
+ * Custom comparison logic used to determine if a combobox item value matches the current selected value. Useful when item values are objects without matching referentially.
+ * With a `createItems()` collection, both arguments are derived values.
+ * Defaults to `Object.is` comparison.
+ */
+isItemEqualToValue?: (itemValue: unknown, value: unknown) =&gt; boolean
+
+/**
+ * The items to be displayed in the list.
+ * Can be a flat array of items, an array of groups with items, or a collection created by
+ * the `createItems()` function, which derives each item&#39;s selection value and label.
+ * Nullish entries are not supported: remove them from the data before passing it.
+ */
+items?: readonly any[] | readonly Group&lt;any&gt;[] | ComboboxItemCollection&lt;unknown, unknown&gt; | undefined
+
+/**
+ * When the item values are objects (`&lt;Combobox.Item value={object}&gt;`), this function converts the object value to a string representation for display in the input.
+ * If the shape of the object is `{ value, label }`, the label will be used automatically without needing to specify this prop.
+ * With a `createItems()` collection, this receives the derived value, and the collection&#39;s
+ * `getLabel` takes precedence for values it can resolve.
+ */
+itemToStringLabel?: (itemValue: unknown) =&gt; string
+
+/**
+ * When the item values are objects (`&lt;Combobox.Item value={object}&gt;`), this function converts the object value to a string representation for form submission.
+ * If the shape of the object is `{ value, label }`, the value will be used automatically without needing to specify this prop.
+ * With a `createItems()` collection, this receives the derived value.
+ */
+itemToStringValue?: (itemValue: unknown) =&gt; string
+
+/**
+ * The maximum number of items to display in the list.
+ */
+limit?: number = -1
+
+/**
+ * The locale to use for string comparison.
+ * Defaults to the user&#39;s runtime locale.
+ */
+locale?: LocalesArgument
+
+/**
+ * Whether to loop keyboard focus back to the input when the end of the list is reached while using the arrow keys. The first item can then be reached by pressing &lt;kbd&gt;ArrowDown&lt;/kbd&gt; again from the input, or the last item can be reached by pressing &lt;kbd&gt;ArrowUp&lt;/kbd&gt; from the input.
+ * The input is always included in the focus loop per [ARIA Authoring Practices](https://www.w3.org/WAI/ARIA/apg/patterns/combobox/).
+ * When disabled, focus does not move when on the last element and the user presses &lt;kbd&gt;ArrowDown&lt;/kbd&gt;, or when on the first element and the user presses &lt;kbd&gt;ArrowUp&lt;/kbd&gt;.
+ */
+loopFocus?: boolean = true
+
+/**
+ * Determines if the popup enters a modal state when open.
+ * - `true`: user interaction is limited to the popup: document page scroll is locked and pointer interactions on outside elements are disabled.
+ * - `false`: user interaction with the rest of the document is allowed.
+ * 
+ * On touch devices, a `true` modal blocks outside taps but leaves the page scrollable unless the popup spans nearly the full viewport width, matching native iOS behavior.
+ */
+modal?: boolean = false
+
+/**
+ * Whether multiple items can be selected.
+ */
+multiple?: boolean = false
+
+/**
+ * Identifies the field when a form is submitted.
+ */
+name?: string
+
+/**
+ * Event handler called when the input value changes.
+ */
+onInputValueChange?: (inputValue: string, eventDetails: ChangeEventDetails) =&gt; void
+
+/**
+ * Callback fired when an item is highlighted or unhighlighted.
+ * Receives the highlighted item value (or `undefined` if no item is highlighted) and event details with a `reason` property describing why the highlight changed.
+ * The `reason` can be:
+ * - `&#39;keyboard&#39;`: the highlight changed due to keyboard navigation.
+ * - `&#39;pointer&#39;`: the highlight changed due to pointer hovering. The event may be a `MouseEvent`
+ *   rather than a `PointerEvent`.
+ * - `&#39;none&#39;`: the highlight changed for another reason, such as typing, `autoHighlight`, the
+ *   item list changing, or the popup opening or closing.
+ */
+onItemHighlighted?: (highlightedValue: unknown, eventDetails: HighlightEventDetails) =&gt; void
+
+/**
+ * Event handler called when the popup is opened or closed.
+ */
+onOpenChange?: (open: boolean, eventDetails: OpenChangeEventDetails) =&gt; void
+
+/**
+ * Event handler called after any animations complete when the popup is opened or closed.
+ */
+onOpenChangeComplete?: (open: boolean) =&gt; void
+
+/**
+ * Event handler called when the selected value of the combobox changes.
+ */
+onValueChange?: (value: unknown, eventDetails: ChangeEventDetails) =&gt; void
+
+/**
+ * Whether the popup is currently open. Use when controlled.
+ */
+open?: boolean
+
+/**
+ * Whether the popup opens when clicking the input.
+ */
+openOnInputClick?: boolean = true
+
+/**
+ * Whether the user should be unable to choose a different option from the popup.
+ */
+readOnly?: boolean = false
+
+/**
+ * Whether the user must choose a value before submitting a form.
+ */
+required?: boolean = false
+
+/**
+ * The selected value of the combobox. Use when controlled.
+ */
+value?: unknown
+
+/**
+ * Whether the items are being externally virtualized.
+ */
+virtualized?: boolean = false</code></pre>
+          </div>
+        </div>
     
         <div class="panel panel-stories">
           
