@@ -1,0 +1,37 @@
+{
+  "components": {
+    "components-avatar": {
+      "id": "components-avatar",
+      "name": "Avatar",
+      "path": "./stories/Avatar.stories.tsx",
+      "import": "import { Avatar } from '@open-resource-discovery/ui-components';",
+      "stories": {
+        "components-avatar--with-image": {
+          "id": "components-avatar--with-image",
+          "name": "With Image",
+          "snippet": "const WithImage = () => (\n  <Avatar.Root>\n    <Avatar.Image src=\"https://i.pravatar.cc/150?u=a\" alt=\"User\" />\n    <Avatar.Fallback>JD</Avatar.Fallback>\n  </Avatar.Root>\n);",
+          "template": [
+            "const WithImage = () => (\n  <Avatar.Root>\n    <Avatar.Image src=\"https://i.pravatar.cc/150?u=a\" alt=\"User\" />\n    <Avatar.Fallback>JD</Avatar.Fallback>\n  </Avatar.Root>\n);"
+          ]
+        },
+        "components-avatar--with-fallback": {
+          "id": "components-avatar--with-fallback",
+          "name": "With Fallback",
+          "snippet": "const WithFallback = () => (\n  <Avatar.Root>\n    <Avatar.Image src=\"https://invalid-url.example/broken.jpg\" alt=\"User\" />\n    <Avatar.Fallback>JD</Avatar.Fallback>\n  </Avatar.Root>\n);",
+          "template": [
+            "const WithFallback = () => (\n  <Avatar.Root>\n    <Avatar.Image src=\"https://invalid-url.example/broken.jpg\" alt=\"User\" />\n    <Avatar.Fallback>JD</Avatar.Fallback>\n  </Avatar.Root>\n);"
+          ]
+        },
+        "components-avatar--sizes": {
+          "id": "components-avatar--sizes",
+          "name": "Sizes",
+          "snippet": "const Sizes = () => (\n  <div className=\"flex items-center gap-4\">\n    <Avatar.Root size=\"sm\">\n      <Avatar.Fallback>SM</Avatar.Fallback>\n    </Avatar.Root>\n    <Avatar.Root size=\"default\">\n      <Avatar.Fallback>MD</Avatar.Fallback>\n    </Avatar.Root>\n    <Avatar.Root size=\"lg\">\n      <Avatar.Fallback>LG</Avatar.Fallback>\n    </Avatar.Root>\n  </div>\n);",
+          "template": [
+            "const Sizes = () => (\n  <div className=\"flex items-center gap-4\">\n    <Avatar.Root size=\"sm\">\n      <Avatar.Fallback>SM</Avatar.Fallback>\n    </Avatar.Root>\n    <Avatar.Root size=\"default\">\n      <Avatar.Fallback>MD</Avatar.Fallback>\n    </Avatar.Root>\n    <Avatar.Root size=\"lg\">\n      <Avatar.Fallback>LG</Avatar.Fallback>\n    </Avatar.Root>\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

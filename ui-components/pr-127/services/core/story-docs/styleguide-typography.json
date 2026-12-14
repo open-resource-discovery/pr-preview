@@ -1,0 +1,30 @@
+{
+  "components": {
+    "styleguide-typography": {
+      "id": "styleguide-typography",
+      "name": "Page",
+      "path": "./stories/Typography.stories.tsx",
+      "import": "import { Page } from '@open-resource-discovery/ui-components';",
+      "stories": {
+        "styleguide-typography--default": {
+          "id": "styleguide-typography--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Page />;",
+          "template": [
+            "const Default = () => <Page",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
