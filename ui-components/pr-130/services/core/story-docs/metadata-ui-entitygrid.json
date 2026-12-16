@@ -1,0 +1,37 @@
+{
+  "components": {
+    "metadata-ui-entitygrid": {
+      "id": "metadata-ui-entitygrid",
+      "name": "EntityGrid",
+      "path": "./stories/EntityGrid.stories.tsx",
+      "import": "import { EmptyState, EntityCard, EntityGrid } from '@open-resource-discovery/ui-components';",
+      "stories": {
+        "metadata-ui-entitygrid--with-items": {
+          "id": "metadata-ui-entitygrid--with-items",
+          "name": "With Items",
+          "snippet": "const WithItems = () => (\n  <EntityGrid<Resource>\n    items={resources}\n    renderCount={(n) => `${n} resources`}\n    renderItem={(r) => <EntityCard kind={r.kind} title={r.title} version={r.version} href=\"\" />}\n  />\n);",
+          "template": [
+            "const WithItems = () => (\n  <EntityGrid<Resource>\n    items={resources}\n    renderCount={(n) => `${n} resources`}\n    renderItem={(r) => <EntityCard kind={r.kind} title={r.title} version={r.version} href=\"\" />}\n  />\n);"
+          ]
+        },
+        "metadata-ui-entitygrid--empty": {
+          "id": "metadata-ui-entitygrid--empty",
+          "name": "Empty",
+          "snippet": "const Empty = () => (\n  <EntityGrid<Resource>\n    items={[]}\n    renderCount={(n) => `${n} resources`}\n    empty={<EmptyState title=\"No resources found\" description=\"Try adjusting your filters.\" />}\n    renderItem={(r) => <EntityCard kind={r.kind} title={r.title} href=\"#\" />}\n  />\n);",
+          "template": [
+            "const Empty = () => (\n  <EntityGrid<Resource>\n    items={[]}\n    renderCount={(n) => `${n} resources`}\n    empty={<EmptyState title=\"No resources found\" description=\"Try adjusting your filters.\" />}\n    renderItem={(r) => <EntityCard kind={r.kind} title={r.title} href=\"#\" />}\n  />\n);"
+          ]
+        },
+        "metadata-ui-entitygrid--with-children": {
+          "id": "metadata-ui-entitygrid--with-children",
+          "name": "With Children",
+          "snippet": "const WithChildren = () => (\n  <EntityGrid items={resources} renderCount={(n) => `${n} items`}>\n    {resources.map((r) => (\n      <EntityCard key={r.id} kind={r.kind} title={r.title} version={r.version} />\n    ))}\n  </EntityGrid>\n);",
+          "template": [
+            "const WithChildren = () => (\n  <EntityGrid items={resources} renderCount={(n) => `${n} items`}>\n    {resources.map((r) => (\n      <EntityCard key={r.id} kind={r.kind} title={r.title} version={r.version} />\n    ))}\n  </EntityGrid>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
