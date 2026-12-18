@@ -5364,7 +5364,7 @@
             {
               "const": "ontology",
               "x-introduced-in-version": "1.18.0",
-              "description": "Standardized capability representing a machine-readable ontology.\nAn ontology can describe a conceptual domain model, a data model, an API model, or several of these.\nA Capability with `type: \"ontology\"` SHOULD provide at least one definition.\nIts definitions SHOULD use `rdf-v1.1`, `rdfs-v1.1`, `owl-v2`, `shacl-v1.0`, `sap-csn-interop-effective-v1`, or an appropriate Specification ID.\nTo publish an RDF graph in several serializations, use the same `type` with different `mediaType` values.\nOWL ontology definitions and complementary SHACL shapes definitions MAY be published together.\nSee [Ontologies](../concepts/ontologies.md) for guidance on choosing a definition type, serializations, combined profiles, and content."
+              "description": "Standardized capability representing a machine-readable ontology.\nAn ontology can describe a conceptual domain model, a data model, an API model, or several of these.\nA Capability with `type: \"ontology\"` SHOULD provide at least one definition.\nIts definitions SHOULD use `rdf-v1.1`, `rdfs-v1.1`, `owl-v2`, `shacl-v1.0`, `linkml`, `ossie-ontology`, `sap-csn-interop-effective-v1`, or an appropriate Specification ID.\nTo publish the same definition in several serializations, use the same `type` with different `mediaType` values.\nOWL ontology definitions and complementary SHACL shapes definitions MAY be published together.\nSee [Ontologies](../concepts/ontologies.md) for guidance on choosing a definition type, serializations, combined profiles, and content."
             },
             {
               "const": "custom",
@@ -6025,6 +6025,16 @@
               "description": "A [Shapes Constraint Language (SHACL)](https://www.w3.org/TR/shacl/) shapes graph for validating RDF data graphs.\nIt can refer to classes and properties defined with RDF Schema or OWL without implying OWL reasoning.\n\nThe `mediaType` MUST identify an RDF 1.1 serialization of the graph.\nIt SHOULD be `text/turtle` (Turtle), `application/ld+json` (JSON-LD), or `application/rdf+xml` (RDF/XML).\nTo publish several serializations, add one definition per `mediaType` with the same `type`.\nThe capability `type` SHOULD be set to `ontology`."
             },
             {
+              "const": "linkml",
+              "x-introduced-in-version": "1.18.0",
+              "description": "A native [LinkML](https://linkml.io/linkml/) schema describing classes, properties, relationships, and constraints of a domain or data model.\nThis type identifies the LinkML schema, rather than a generated artifact such as JSON Schema, OWL, or SHACL.\n\nThe `mediaType` MUST be set to `application/yaml` or `application/json`.\nThe capability `type` SHOULD be set to `ontology`."
+            },
+            {
+              "const": "ossie-ontology",
+              "x-introduced-in-version": "1.18.0",
+              "description": "A native [Apache Ossie ontology document](https://github.com/apache/ossie/blob/main/ontology/ontology.md) describing enterprise concepts, relationships, and business rules.\nThis type identifies the ontology format, rather than the separate Ossie core semantic-model or mapping formats.\nThe document MUST declare the applicable Ossie specification version in its `version` property.\nThe upstream ontology specification is currently in development; consumers must check support for the declared version.\n\nThe `mediaType` MUST be set to `application/yaml` or `application/json`.\nThe capability `type` SHOULD be set to `ontology`."
+            },
+            {
               "const": "sap-csn-interop-effective-v1",
               "x-introduced-in-version": "1.18.0",
               "description": "[CSN Interop Effective](https://sap.github.io/csn-interop-specification/) is a standardized and interoperable\n[CSN](https://cap.cloud.sap/docs/cds/csn) export that can describe a complete CDS domain model.\n\nThe `mediaType` MUST be set to `application/json`.\nThe capability `type` SHOULD be set to `ontology`."
@@ -6048,13 +6058,14 @@
           ]
         },
         "mediaType": {
-          "description": "The [Media Type](https://www.iana.org/assignments/media-types/media-types.xhtml) of the definition serialization format.\nA consuming application can use this information to know which file format parser it needs to use.\nThe same definition can be published in several serializations, with one definition entry per `mediaType`.\n\nThe `mediaType` MUST match the definition `type`:\n`rdf-v1.1`, `rdfs-v1.1`, `owl-v2`, and `shacl-v1.0` MUST use an RDF 1.1 serialization, which SHOULD be `text/turtle`, `application/ld+json`, or `application/rdf+xml`.\n`sap-csn-interop-effective-v1` and `sap.mdo:mdi-capability-definition:v1` MUST use `application/json`.\n`arazzo-v1` MUST use `application/json` or `application/yaml`.\n`agent-skill-zip` and `agent-plugin-zip` MUST use `application/zip`.\n\nIf no Media Type is registered for the referenced file,\n`text/plain` MAY be used for arbitrary plain-text and `application/octet-stream` for arbitrary binary data.\n",
+          "description": "The [Media Type](https://www.iana.org/assignments/media-types/media-types.xhtml) of the definition serialization format.\nA consuming application can use this information to know which file format parser it needs to use.\nThe same definition can be published in several serializations, with one definition entry per `mediaType`.\n\nThe `mediaType` MUST match the definition `type`:\n`rdf-v1.1`, `rdfs-v1.1`, `owl-v2`, and `shacl-v1.0` MUST use an RDF 1.1 serialization, which SHOULD be `text/turtle`, `application/ld+json`, or `application/rdf+xml`.\n`linkml` and `ossie-ontology` MUST use `application/yaml` or `application/json`.\n`sap-csn-interop-effective-v1` and `sap.mdo:mdi-capability-definition:v1` MUST use `application/json`.\n`arazzo-v1` MUST use `application/json` or `application/yaml`.\n`agent-skill-zip` and `agent-plugin-zip` MUST use `application/zip`.\n\nIf no Media Type is registered for the referenced file,\n`text/plain` MAY be used for arbitrary plain-text and `application/octet-stream` for arbitrary binary data.\n",
           "type": "string",
           "pattern": "^(application|text)\\/[a-zA-Z0-9][a-zA-Z0-9.+\\-]*$",
           "examples": [
             "application/json",
             "text/turtle",
-            "application/ld+json"
+            "application/ld+json",
+            "application/yaml"
           ]
         },
         "url": {
