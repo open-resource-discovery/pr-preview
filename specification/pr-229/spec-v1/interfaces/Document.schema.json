@@ -5364,7 +5364,7 @@
             {
               "const": "ontology",
               "x-introduced-in-version": "1.18.0",
-              "description": "Standardized capability representing a machine-readable ontology.\nAn ontology defines concepts, relationships, and constraints, ranging from conceptual domain models to data-aligned semantic models.\nA Capability with `type: \"ontology\"` SHOULD provide at least one definition.\nIts definitions SHOULD use `rdf-v1.1`, `rdfs-v1.1`, `owl-v2`, `shacl-v1.0`, `linkml`, `ossie-ontology`, `sap-csn-interop-effective-v1`, or an appropriate Specification ID.\nTo publish the same definition in several serializations, use the same `type` with different `mediaType` values.\nOWL ontology definitions and complementary SHACL shapes definitions MAY be published together.\nSee [Ontologies](../concepts/ontologies.md) for guidance on choosing a definition type, serializations, combined profiles, and content."
+              "description": "Standardized capability representing a machine-readable ontology.\nAn ontology defines concepts, relationships, and constraints, ranging from conceptual domain models to data-aligned semantic models.\nA Capability with `type: \"ontology\"` SHOULD provide at least one definition.\nIts definitions SHOULD use `rdf-v1.1`, `rdfs-v1.1`, `owl-v2`, `shacl-v1.0`, `linkml`, `ossie-ontology`, `sap-csn-interop-effective-v1`, or an appropriate Specification ID.\nTo publish the same definition in several serializations, use the same `type` with different `mediaType` values.\nOWL ontology definitions and complementary SHACL shapes definitions MAY be published together.\nSee [Ontologies and Entity Types](../concepts/ontologies.md) for guidance on choosing a definition type, serializations, combined profiles, and content."
             },
             {
               "const": "custom",
@@ -6032,7 +6032,7 @@
             {
               "const": "ossie-ontology",
               "x-introduced-in-version": "1.18.0",
-              "description": "A native [Apache Ossie ontology document](https://github.com/apache/ossie/blob/main/ontology/ontology.md) describing enterprise concepts, relationships, and business rules.\nThis type identifies the ontology format, rather than the separate Ossie core semantic-model or mapping formats.\nThe document MUST declare the applicable Ossie specification version in its `version` property.\nThe upstream ontology specification is currently in development; consumers must check support for the declared version.\n\nThe `mediaType` MUST be set to `application/yaml` or `application/json`.\nThe capability `type` SHOULD be set to `ontology`."
+              "description": "A native [Apache Ossie ontology document](https://github.com/apache/ossie/blob/main/ontology/ontology.md) describing enterprise concepts, relationships, and business rules.\nThis type identifies the ontology format, rather than the separate Ossie core semantic-model or mapping formats.\nThe document MUST declare the applicable Ossie specification version in its `version` property.\nThe upstream ontology specification is currently in development; consumers need to check support for the declared version.\n\nThe `mediaType` MUST be set to `application/yaml` or `application/json`.\nThe capability `type` SHOULD be set to `ontology`."
             },
             {
               "const": "sap-csn-interop-effective-v1",
