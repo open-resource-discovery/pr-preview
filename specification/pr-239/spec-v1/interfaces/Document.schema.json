@@ -8244,7 +8244,6 @@
       "type": "object",
       "title": "Tombstone",
       "x-ums-type": "ignore",
-      "tsType": "{ removalDate: string; description?: string; [key: string]: unknown } & (\n  { ordId: string; groupId?: never; groupTypeId?: never } |\n  { ordId?: never; groupId: string; groupTypeId?: never } |\n  { ordId?: never; groupId?: never; groupTypeId: string }\n)",
       "description": "A tombstone indicates that a previously published ORD resource or taxonomy has been removed / decommissioned / archived.\nThis MUST be indicated explicitly, so ORD aggregators and consumers can learn about the removal.\n\nExactly one of `ordId`, `groupId`, or `groupTypeId` MUST be present to state which ORD resource or taxonomy item the Tombstone addresses.\nThe other two properties MUST be absent.\n\nThe tombstone MUST be kept sufficiently long (at least 31 days) so that all ORD aggregators can learn about the tombstone.",
       "properties": {
         "ordId": {
