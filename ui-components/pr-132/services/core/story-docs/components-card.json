@@ -1,0 +1,37 @@
+{
+  "components": {
+    "components-card": {
+      "id": "components-card",
+      "name": "Card",
+      "path": "./stories/Card.stories.tsx",
+      "import": "import { Button, Card, SimpleCard } from '@open-resource-discovery/ui-components';",
+      "stories": {
+        "components-card--default": {
+          "id": "components-card--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Card style={{ width: \"100%\", maxWidth: 350 }}>\n    <Card.Header>\n      <Card.Title>Card Title</Card.Title>\n      <Card.Description>Card description goes here.</Card.Description>\n    </Card.Header>\n    <Card.Content>\n      <p>Card content goes here. This is where the main body of the card would be displayed.</p>\n    </Card.Content>\n    <Card.Footer className=\"gap-2\">\n      <Button variant=\"outline\">Cancel</Button>\n      <Button>Submit</Button>\n    </Card.Footer>\n  </Card>\n);",
+          "template": [
+            "const Default = () => (\n  <Card style={{ width: \"100%\", maxWidth: 350 }}>\n    <Card.Header>\n      <Card.Title>Card Title</Card.Title>\n      <Card.Description>Card description goes here.</Card.Description>\n    </Card.Header>\n    <Card.Content>\n      <p>Card content goes here. This is where the main body of the card would be displayed.</p>\n    </Card.Content>\n    <Card.Footer className=\"gap-2\">\n      <Button variant=\"outline\">Cancel</Button>\n      <Button>Submit</Button>\n    </Card.Footer>\n  </Card>\n);"
+          ]
+        },
+        "components-card--simple": {
+          "id": "components-card--simple",
+          "name": "Simple",
+          "snippet": "const Simple = () => (\n  <SimpleCard\n    style={{ width: \"100%\", maxWidth: 350 }}\n    title=\"Notifications\"\n    description=\"You have 3 unread messages.\"\n    content={<p className=\"text-sm text-muted-foreground\">Check your inbox for the latest updates.</p>}\n    buttons={\n      <>\n        <Button variant=\"outline\" size=\"sm\">Dismiss</Button>\n        <Button size=\"sm\">View All</Button>\n      </>\n    }\n  />\n);",
+          "template": [
+            "const Simple = () => (\n  <SimpleCard\n    style={{ width: \"100%\", maxWidth: 350 }}\n    title=\"Notifications\"\n    description=\"You have 3 unread messages.\"\n    content={<p className=\"text-sm text-muted-foreground\">Check your inbox for the latest updates.</p>}\n    buttons={\n      <>\n        <Button variant=\"outline\" size=\"sm\">Dismiss</Button>\n        <Button size=\"sm\">View All</Button>\n      </>\n    }\n  />\n);"
+          ]
+        },
+        "components-card--minimal-simple-card": {
+          "id": "components-card--minimal-simple-card",
+          "name": "Minimal Simple Card",
+          "snippet": "const MinimalSimpleCard = () => (\n  <SimpleCard\n    style={{ width: \"100%\", maxWidth: 350 }}\n    title=\"Simple Title Only\"\n  />\n);",
+          "template": [
+            "const MinimalSimpleCard = () => (\n  <SimpleCard\n    style={{ width: \"100%\", maxWidth: 350 }}\n    title=\"Simple Title Only\"\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
