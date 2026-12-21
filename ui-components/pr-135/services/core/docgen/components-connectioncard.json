@@ -1,0 +1,64 @@
+{
+  "components": {
+    "components-connectioncard": {
+      "id": "components-connectioncard",
+      "path": "./stories/ConnectionCard.stories.tsx",
+      "name": "ConnectionCard",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ConnectionCard",
+        "exportName": "ConnectionCard",
+        "filePath": "src/components/connection-card/index.ts",
+        "props": {
+          "selected": {
+            "name": "selected",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ConnectionCardRootProps",
+              "fileName": "src/components/connection-card/ConnectionCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ConnectionCardRootProps",
+                "fileName": "src/components/connection-card/ConnectionCard.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "HTMLAttributes",
+              "AriaAttributes",
+              "Attributes",
+              "RefAttributes"
+            ],
+            "count": 280
+          }
+        ]
+      },
+      "argTypes": {
+        "selected": {
+          "name": "selected",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

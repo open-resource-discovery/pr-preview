@@ -1,0 +1,30 @@
+{
+  "components": {
+    "components-typingindicator": {
+      "id": "components-typingindicator",
+      "path": "./stories/TypingIndicator.stories.tsx",
+      "name": "TypingIndicator",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TypingIndicator",
+        "exportName": "TypingIndicator",
+        "filePath": "src/components/typing-indicator/index.ts",
+        "props": {},
+        "hiddenProps": [
+          {
+            "fileName": "node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "HTMLAttributes",
+              "AriaAttributes",
+              "Attributes",
+              "RefAttributes"
+            ],
+            "count": 280
+          }
+        ]
+      },
+      "argTypes": {}
+    }
+  }
+}

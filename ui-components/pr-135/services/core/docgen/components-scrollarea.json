@@ -1,0 +1,69 @@
+{
+  "components": {
+    "components-scrollarea": {
+      "id": "components-scrollarea",
+      "path": "./stories/ScrollArea.stories.tsx",
+      "name": "ScrollArea",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ScrollArea",
+        "exportName": "ScrollArea",
+        "filePath": "src/components/scroll-area/index.ts",
+        "props": {
+          "autoScroll": {
+            "name": "autoScroll",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ScrollAreaProps",
+              "fileName": "src/components/scroll-area/ScrollArea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/scroll-area/ScrollArea.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "HTMLAttributes",
+              "AriaAttributes",
+              "Attributes",
+              "RefAttributes"
+            ],
+            "count": 280
+          }
+        ]
+      },
+      "argTypes": {
+        "autoScroll": {
+          "name": "autoScroll",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}
