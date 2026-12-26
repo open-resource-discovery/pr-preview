@@ -1,0 +1,127 @@
+{
+  "components": {
+    "components-textarea": {
+      "id": "components-textarea",
+      "name": "Textarea",
+      "path": "./stories/Textarea.stories.tsx",
+      "import": "import { Textarea } from '@open-resource-discovery/ui-components';",
+      "stories": {
+        "components-textarea--default": {
+          "id": "components-textarea--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Textarea placeholder=\"Type your message here...\" />;",
+          "template": [
+            "const Default = () => <Textarea",
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"Type your message here...\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placeholder"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-textarea--with-value": {
+          "id": "components-textarea--with-value",
+          "name": "With Value",
+          "snippet": "const WithValue = () => (\n  <Textarea defaultValue=\"This is a textarea with some content.\" />\n);",
+          "template": [
+            "const WithValue = () => (\n  <Textarea",
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue=\"This is a textarea with some content.\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "defaultValue"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-textarea--disabled": {
+          "id": "components-textarea--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => <Textarea placeholder=\"Disabled textarea\" disabled />;",
+          "template": [
+            "const Disabled = () => <Textarea",
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"Disabled textarea\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placeholder",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-textarea--with-rows": {
+          "id": "components-textarea--with-rows",
+          "name": "With Rows",
+          "snippet": "const WithRows = () => <Textarea placeholder=\"Taller textarea...\" rows={6} />;",
+          "template": [
+            "const WithRows = () => <Textarea",
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"Taller textarea...\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": " rows={6}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placeholder",
+                "rows"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

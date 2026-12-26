@@ -1,0 +1,347 @@
+{
+  "components": {
+    "components-codeeditor": {
+      "id": "components-codeeditor",
+      "path": "./stories/CodeEditor.stories.tsx",
+      "name": "CodeEditor",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CodeEditor",
+        "exportName": "CodeEditor",
+        "filePath": "src/components/code-editor/index.ts",
+        "props": {
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CodeEditorProps",
+              "fileName": "src/components/code-editor/CodeEditor.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CodeEditorProps",
+                "fileName": "src/components/code-editor/CodeEditor.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(value: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CodeEditorProps",
+              "fileName": "src/components/code-editor/CodeEditor.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CodeEditorProps",
+                "fileName": "src/components/code-editor/CodeEditor.tsx"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CodeEditorProps",
+              "fileName": "src/components/code-editor/CodeEditor.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CodeEditorProps",
+                "fileName": "src/components/code-editor/CodeEditor.tsx"
+              }
+            ]
+          },
+          "language": {
+            "name": "language",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"json\""
+            },
+            "parent": {
+              "name": "CodeEditorProps",
+              "fileName": "src/components/code-editor/CodeEditor.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CodeEditorProps",
+                "fileName": "src/components/code-editor/CodeEditor.tsx"
+              }
+            ]
+          },
+          "readOnly": {
+            "name": "readOnly",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "CodeEditorProps",
+              "fileName": "src/components/code-editor/CodeEditor.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CodeEditorProps",
+                "fileName": "src/components/code-editor/CodeEditor.tsx"
+              }
+            ]
+          },
+          "lineNumbers": {
+            "name": "lineNumbers",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"on\" | \"off\"",
+              "value": [
+                {
+                  "value": "\"on\""
+                },
+                {
+                  "value": "\"off\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"on\""
+            },
+            "parent": {
+              "name": "CodeEditorProps",
+              "fileName": "src/components/code-editor/CodeEditor.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CodeEditorProps",
+                "fileName": "src/components/code-editor/CodeEditor.tsx"
+              }
+            ]
+          },
+          "minHeight": {
+            "name": "minHeight",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"300px\""
+            },
+            "parent": {
+              "name": "CodeEditorProps",
+              "fileName": "src/components/code-editor/CodeEditor.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CodeEditorProps",
+                "fileName": "src/components/code-editor/CodeEditor.tsx"
+              }
+            ]
+          },
+          "height": {
+            "name": "height",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CodeEditorProps",
+              "fileName": "src/components/code-editor/CodeEditor.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CodeEditorProps",
+                "fileName": "src/components/code-editor/CodeEditor.tsx"
+              }
+            ]
+          },
+          "showToolbar": {
+            "name": "showToolbar",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "CodeEditorProps",
+              "fileName": "src/components/code-editor/CodeEditor.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CodeEditorProps",
+                "fileName": "src/components/code-editor/CodeEditor.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: string) => void"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "language": {
+          "name": "language",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"json\""
+            }
+          }
+        },
+        "readOnly": {
+          "name": "readOnly",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "lineNumbers": {
+          "name": "lineNumbers",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"on\" | \"off\"",
+            "name": "enum",
+            "value": [
+              "on",
+              "off"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"on\" | \"off\""
+            },
+            "defaultValue": {
+              "summary": "\"on\""
+            }
+          }
+        },
+        "minHeight": {
+          "name": "minHeight",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"300px\""
+            }
+          }
+        },
+        "height": {
+          "name": "height",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "showToolbar": {
+          "name": "showToolbar",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        }
+      }
+    }
+  }
+}
