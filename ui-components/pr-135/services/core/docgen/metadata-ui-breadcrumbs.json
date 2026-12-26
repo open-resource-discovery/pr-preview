@@ -77,7 +77,7 @@
             "name": "linkRender",
             "required": false,
             "type": {
-              "name": "any"
+              "name": "LinkRender"
             },
             "description": "Default link renderer for items without their own `render`.",
             "defaultValue": null,
@@ -201,11 +201,11 @@
           "type": {
             "required": false,
             "name": "other",
-            "value": "any"
+            "value": "LinkRender"
           },
           "table": {
             "type": {
-              "summary": "any"
+              "summary": "LinkRender"
             }
           }
         },

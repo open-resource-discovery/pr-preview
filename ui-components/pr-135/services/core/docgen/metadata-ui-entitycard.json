@@ -201,7 +201,7 @@
             "name": "render",
             "required": false,
             "type": {
-              "name": "any"
+              "name": "LinkRender"
             },
             "description": "Link renderer (Next.js / TanStack Router) — takes precedence over `href`. No router dependency.",
             "defaultValue": null,
@@ -397,7 +397,19 @@
             "name": "size",
             "required": false,
             "type": {
-              "name": "\"sm\" | \"md\" | null | undefined"
+              "name": "enum",
+              "raw": "\"md\" | \"sm\" | null",
+              "value": [
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "null"
+                }
+              ]
             },
             "description": "",
             "defaultValue": {
@@ -561,11 +573,11 @@
           "type": {
             "required": false,
             "name": "other",
-            "value": "any"
+            "value": "LinkRender"
           },
           "table": {
             "type": {
-              "summary": "any"
+              "summary": "LinkRender"
             }
           }
         },
@@ -707,12 +719,17 @@
           "description": "",
           "type": {
             "required": false,
-            "name": "other",
-            "value": "\"sm\" | \"md\" | null | undefined"
+            "raw": "\"md\" | \"sm\" | null",
+            "name": "enum",
+            "value": [
+              "md",
+              "sm",
+              null
+            ]
           },
           "table": {
             "type": {
-              "summary": "\"sm\" | \"md\" | null | undefined"
+              "summary": "\"md\" | \"sm\" | null"
             },
             "defaultValue": {
               "summary": "\"md\""

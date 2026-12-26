@@ -74,7 +74,28 @@
             "name": "tone",
             "required": false,
             "type": {
-              "name": "\"success\" | \"warning\" | \"neutral\" | \"info\" | \"critical\" | null | undefined"
+              "name": "enum",
+              "raw": "\"critical\" | \"info\" | \"neutral\" | \"success\" | \"warning\" | null",
+              "value": [
+                {
+                  "value": "\"critical\""
+                },
+                {
+                  "value": "\"info\""
+                },
+                {
+                  "value": "\"neutral\""
+                },
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"warning\""
+                },
+                {
+                  "value": "null"
+                }
+              ]
             },
             "description": "",
             "defaultValue": null
@@ -83,7 +104,19 @@
             "name": "size",
             "required": false,
             "type": {
-              "name": "\"sm\" | \"default\" | null | undefined"
+              "name": "enum",
+              "raw": "\"default\" | \"sm\" | null",
+              "value": [
+                {
+                  "value": "\"default\""
+                },
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "null"
+                }
+              ]
             },
             "description": "",
             "defaultValue": null
@@ -153,12 +186,20 @@
           "description": "",
           "type": {
             "required": false,
-            "name": "other",
-            "value": "\"success\" | \"warning\" | \"neutral\" | \"info\" | \"critical\" | null | undefined"
+            "raw": "\"critical\" | \"info\" | \"neutral\" | \"success\" | \"warning\" | null",
+            "name": "enum",
+            "value": [
+              "critical",
+              "info",
+              "neutral",
+              "success",
+              "warning",
+              null
+            ]
           },
           "table": {
             "type": {
-              "summary": "\"success\" | \"warning\" | \"neutral\" | \"info\" | \"critical\" | null | undefined"
+              "summary": "\"critical\" | \"info\" | \"neutral\" | \"success\" | \"warning\" | null"
             }
           }
         },
@@ -167,12 +208,17 @@
           "description": "",
           "type": {
             "required": false,
-            "name": "other",
-            "value": "\"sm\" | \"default\" | null | undefined"
+            "raw": "\"default\" | \"sm\" | null",
+            "name": "enum",
+            "value": [
+              "default",
+              "sm",
+              null
+            ]
           },
           "table": {
             "type": {
-              "summary": "\"sm\" | \"default\" | null | undefined"
+              "summary": "\"default\" | \"sm\" | null"
             }
           }
         }

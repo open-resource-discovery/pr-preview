@@ -267,7 +267,7 @@
             "name": "highlighter",
             "required": false,
             "type": {
-              "name": "any"
+              "name": "HighlighterLike"
             },
             "description": "",
             "defaultValue": null,
@@ -555,11 +555,11 @@
           "type": {
             "required": false,
             "name": "other",
-            "value": "any"
+            "value": "HighlighterLike"
           },
           "table": {
             "type": {
-              "summary": "any"
+              "summary": "HighlighterLike"
             }
           }
         },
