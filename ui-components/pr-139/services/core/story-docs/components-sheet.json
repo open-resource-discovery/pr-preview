@@ -1,0 +1,53 @@
+{
+  "components": {
+    "components-sheet": {
+      "id": "components-sheet",
+      "name": "Sheet.Root",
+      "path": "./stories/Sheet.stories.tsx",
+      "import": "import { Button, Field, Input, Sheet, SimpleSheet } from '@open-resource-discovery/ui-components';",
+      "stories": {
+        "components-sheet--right": {
+          "id": "components-sheet--right",
+          "name": "Right",
+          "snippet": "const Right = () => <SheetExample side=\"right\" />;",
+          "template": [
+            "const Right = () => <SheetExample side=\"right\" />;"
+          ]
+        },
+        "components-sheet--left": {
+          "id": "components-sheet--left",
+          "name": "Left",
+          "snippet": "const Left = () => <SheetExample side=\"left\" />;",
+          "template": [
+            "const Left = () => <SheetExample side=\"left\" />;"
+          ]
+        },
+        "components-sheet--top": {
+          "id": "components-sheet--top",
+          "name": "Top",
+          "snippet": "const Top = () => <SheetExample side=\"top\" />;",
+          "template": [
+            "const Top = () => <SheetExample side=\"top\" />;"
+          ]
+        },
+        "components-sheet--bottom": {
+          "id": "components-sheet--bottom",
+          "name": "Bottom",
+          "snippet": "const Bottom = () => <SheetExample side=\"bottom\" />;",
+          "template": [
+            "const Bottom = () => <SheetExample side=\"bottom\" />;"
+          ]
+        },
+        "components-sheet--simple": {
+          "id": "components-sheet--simple",
+          "name": "Simple",
+          "snippet": "const Simple = () => (\n  <SimpleSheet\n    side=\"right\"\n    trigger={<Button>Open filters</Button>}\n    title=\"Filters\"\n    description=\"Refine the list of resources.\"\n    footer={\n      <>\n        <Sheet.Close render={<Button variant=\"outline\">Reset</Button>} />\n        <Sheet.Close render={<Button>Apply</Button>} />\n      </>\n    }\n  >\n    <div className=\"flex flex-col gap-3 text-sm\">\n      <p>Status, type, owner, and more.</p>\n    </div>\n  </SimpleSheet>\n);",
+          "template": [
+            "const Simple = () => (\n  <SimpleSheet\n    side=\"right\"\n    trigger={<Button>Open filters</Button>}\n    title=\"Filters\"\n    description=\"Refine the list of resources.\"\n    footer={\n      <>\n        <Sheet.Close render={<Button variant=\"outline\">Reset</Button>} />\n        <Sheet.Close render={<Button>Apply</Button>} />\n      </>\n    }\n  >\n    <div className=\"flex flex-col gap-3 text-sm\">\n      <p>Status, type, owner, and more.</p>\n    </div>\n  </SimpleSheet>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,1 @@
+import{n,o}from"./rolldown-runtime-tkvu1Uhr.js";import{t}from"./react-CfMYCKR_.js";function r({controlled:n,default:o,name:t,state:r=`value`}){let{current:a}=i.useRef(n!==void 0),[e,s]=i.useState(()=>o);return[a&&n!==void 0?n:e,i.useCallback(n=>{a||s(n)},[])]}var i;function a(){return(a=n((()=>{i=o(t(),1)})))()}export{r as n,a as t};

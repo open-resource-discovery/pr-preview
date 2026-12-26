@@ -1,0 +1,131 @@
+{
+  "components": {
+    "metadata-ui-emptystate": {
+      "id": "metadata-ui-emptystate",
+      "name": "EmptyState",
+      "path": "./stories/EmptyState.stories.tsx",
+      "import": "import { Button, EmptyState, ThemeRoot } from '@open-resource-discovery/ui-components';",
+      "stories": {
+        "metadata-ui-emptystate--default": {
+          "id": "metadata-ui-emptystate--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <EmptyState\n    icon={<svg\n      aria-hidden=\"true\"\n      viewBox=\"0 0 24 24\"\n      width=\"20\"\n      height=\"20\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth=\"2\"\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\">\n      <circle cx=\"11\" cy=\"11\" r=\"8\" />\n      <path d=\"m21 21-4.3-4.3\" />\n    </svg>}\n    title=\"No results found\"\n    description=\"Try adjusting your search or filters to find what you are looking for.\"\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <EmptyState",
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon={<svg\n      aria-hidden=\"true\"\n      viewBox=\"0 0 24 24\"\n      width=\"20\"\n      height=\"20\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth=\"2\"\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\">\n      <circle cx=\"11\" cy=\"11\" r=\"8\" />\n      <path d=\"m21 21-4.3-4.3\" />\n    </svg>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"No results found\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Try adjusting your search or filters to find what you are looking for.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "icon",
+                "title",
+                "description"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "metadata-ui-emptystate--with-action": {
+          "id": "metadata-ui-emptystate--with-action",
+          "name": "With Action",
+          "snippet": "const WithAction = () => (\n  <EmptyState\n    icon={<svg\n      aria-hidden=\"true\"\n      viewBox=\"0 0 24 24\"\n      width=\"20\"\n      height=\"20\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth=\"2\"\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\">\n      <circle cx=\"11\" cy=\"11\" r=\"8\" />\n      <path d=\"m21 21-4.3-4.3\" />\n    </svg>}\n    title=\"No products yet\"\n    description=\"Products discovered in your landscapes will appear here.\"\n    actions={<Button variant=\"outline\">Reset filters</Button>}\n  />\n);",
+          "template": [
+            "const WithAction = () => (\n  <EmptyState",
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon={<svg\n      aria-hidden=\"true\"\n      viewBox=\"0 0 24 24\"\n      width=\"20\"\n      height=\"20\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth=\"2\"\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\">\n      <circle cx=\"11\" cy=\"11\" r=\"8\" />\n      <path d=\"m21 21-4.3-4.3\" />\n    </svg>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"No products yet\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Products discovered in your landscapes will appear here.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actions",
+              "text": "\n    actions={<Button variant=\"outline\">Reset filters</Button>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "icon",
+                "title",
+                "description",
+                "actions"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "metadata-ui-emptystate--title-only": {
+          "id": "metadata-ui-emptystate--title-only",
+          "name": "Title Only",
+          "snippet": "const TitleOnly = () => <EmptyState title=\"Nothing to show\" />;",
+          "template": [
+            "const TitleOnly = () => <EmptyState",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"Nothing to show\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "metadata-ui-emptystate--dark-mode": {
+          "id": "metadata-ui-emptystate--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => (\n  <ThemeRoot defaultTheme=\"dark\" style={{ padding: 24 }}>\n    <EmptyState\n      icon={SearchIcon}\n      title=\"No results found\"\n      description=\"Try adjusting your search or filters.\"\n      actions={<Button variant=\"outline\">Reset filters</Button>}\n    />\n  </ThemeRoot>\n);",
+          "template": [
+            "const DarkMode = () => (\n  <ThemeRoot defaultTheme=\"dark\" style={{ padding: 24 }}>\n    <EmptyState\n      icon={SearchIcon}\n      title=\"No results found\"\n      description=\"Try adjusting your search or filters.\"\n      actions={<Button variant=\"outline\">Reset filters</Button>}\n    />\n  </ThemeRoot>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,16 @@
+import{n}from"./rolldown-runtime-tkvu1Uhr.js";import{a}from"./iframe-RegOdudb.js";import{t}from"./react-CfMYCKR_.js";import{n as e,t as i}from"./cn-TYyPbx6t.js";import{r,t as o}from"./Button-Nhpn0tYC.js";var s,c,l;function u(){return(u=n((()=>{s=t(),e(),r(),c=a(),l=s.forwardRef(({onSubmit:n,placeholder:a=`Type a message...`,disabled:t,loading:e,onCancel:r,className:l,...u},d)=>{let f=s.useRef(null),p=s.useCallback(()=>{let n=f.current;n&&(n.style.height=`auto`,n.style.height=`40px`)},[]),m=s.useCallback(()=>{let n=f.current;n&&(n.style.height=`auto`,n.style.height=`${Math.min(n.scrollHeight,120)}px`)},[]),h=s.useCallback(a=>{a?.preventDefault();let t=f.current;if(!t)return;let e=t.value.trim();e&&(n?.(e),t.value=``,p())},[n,p]),g=s.useCallback(n=>{n.key===`Enter`&&!n.shiftKey&&(n.preventDefault(),h())},[h]);return c.jsxs(`form`,{ref:d,className:i(`ordu:border-t ordu:border-border ordu:p-3 ordu:flex ordu:items-end ordu:gap-2`,l),onSubmit:h,...u,children:[c.jsx(`textarea`,{ref:f,rows:1,placeholder:a,disabled:t||e,onInput:m,onKeyDown:g,className:`ordu:flex-1 ordu:resize-none ordu:bg-transparent ordu:text-sm ordu:placeholder:text-muted-foreground ordu:focus:outline-none ordu:min-h-[40px] ordu:max-h-[120px] ordu:py-2.5`}),e?c.jsx(o,{type:`button`,variant:`ghost`,size:`icon`,onClick:r,"aria-label":`Stop`,children:c.jsx(`svg`,{xmlns:`http://www.w3.org/2000/svg`,width:`16`,height:`16`,viewBox:`0 0 24 24`,fill:`currentColor`,children:c.jsx(`rect`,{x:`6`,y:`6`,width:`12`,height:`12`,rx:`2`})})}):c.jsx(o,{type:`submit`,variant:`ghost`,size:`icon`,disabled:t,"aria-label":`Send`,children:c.jsxs(`svg`,{xmlns:`http://www.w3.org/2000/svg`,width:`16`,height:`16`,viewBox:`0 0 24 24`,fill:`none`,stroke:`currentColor`,strokeWidth:`2`,strokeLinecap:`round`,strokeLinejoin:`round`,children:[c.jsx(`path`,{d:`M12 19V5`}),c.jsx(`path`,{d:`m5 12 7-7 7 7`})]})})]})}),l.displayName=`ChatInput`})))()}var d,f,p,m,h,g;function _(){return(_=n((()=>{u(),d=a(),f={title:`Components/ChatInput`,component:l,parameters:{layout:`centered`},tags:[`autodocs`],decorators:[n=>d.jsx(`div`,{style:{width:`100%`,maxWidth:400},children:d.jsx(n,{})})]},p={args:{placeholder:`Type a message...`,onSubmit:n=>console.log(`Submitted:`,n)}},m={args:{placeholder:`Connect to start chatting...`,disabled:!0}},h={args:{loading:!0,onCancel:()=>console.log(`Cancelled`)}},g=[`Default`,`Disabled`,`Loading`],p.parameters={...p.parameters,docs:{...p.parameters?.docs,source:{originalSource:`{
+  args: {
+    placeholder: 'Type a message...',
+    onSubmit: (value) => console.log('Submitted:', value),
+  },
+}`,...p.parameters?.docs?.source}}},m.parameters={...m.parameters,docs:{...m.parameters?.docs,source:{originalSource:`{
+  args: {
+    placeholder: 'Connect to start chatting...',
+    disabled: true,
+  },
+}`,...m.parameters?.docs?.source}}},h.parameters={...h.parameters,docs:{...h.parameters?.docs,source:{originalSource:`{
+  args: {
+    loading: true,
+    onCancel: () => console.log('Cancelled'),
+  },
+}`,...h.parameters?.docs?.source}}}})))()}_();export{p as Default,m as Disabled,h as Loading,g as __namedExportsOrder,f as default};

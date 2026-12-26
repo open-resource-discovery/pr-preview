@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime-tkvu1Uhr.js";var t;function e(){return(e=n((()=>{t=function(n,t){return function(e,...r){let i=new URL(n);return i.searchParams.set(`code`,e.toString()),r.forEach(n=>i.searchParams.append(`args[]`,n)),`${t} error #${e}; visit ${i} for the full message.`}}(`https://base-ui.com/production-error`,`Base UI`)})))()}export{e as n,t};

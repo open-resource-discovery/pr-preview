@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime-tkvu1Uhr.js";import{f as t,p as e}from"./useRenderElement-C8DTIjAN.js";function r(n){return e(19)?n:n?`true`:void 0}function i(){return(i=n((()=>{t()})))()}export{i as n,r as t};

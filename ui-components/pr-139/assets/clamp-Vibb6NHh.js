@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime-tkvu1Uhr.js";function t(n,t=-(2**53-1),e=2**53-1){return Math.max(t,Math.min(n,e))}function e(){return(e=n((()=>{})))()}export{e as n,t};

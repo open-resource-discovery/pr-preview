@@ -1,0 +1,10 @@
+import{n}from"./rolldown-runtime-tkvu1Uhr.js";import{a}from"./iframe-RegOdudb.js";import{t}from"./react-CfMYCKR_.js";import{n as r,t as i}from"./cn-TYyPbx6t.js";var e,o,s;function c(){return(c=n((()=>{e=t(),r(),o=a(),s=e.forwardRef(({className:n,...a},t)=>o.jsxs(`div`,{ref:t,className:i(`ordu:flex ordu:items-center ordu:gap-1 ordu:px-4 ordu:py-2`,n),...a,children:[o.jsx(`span`,{className:`ordu:w-2 ordu:h-2 ordu:rounded-full ordu:bg-muted-foreground ordu:animate-ord-bounce ordu:[animation-delay:0s]`}),o.jsx(`span`,{className:`ordu:w-2 ordu:h-2 ordu:rounded-full ordu:bg-muted-foreground ordu:animate-ord-bounce ordu:[animation-delay:0.15s]`}),o.jsx(`span`,{className:`ordu:w-2 ordu:h-2 ordu:rounded-full ordu:bg-muted-foreground ordu:animate-ord-bounce ordu:[animation-delay:0.3s]`})]})),s.displayName=`TypingIndicator`})))()}var l,u,d,f,p;function m(){return(m=n((()=>{c(),l=a(),u={title:`Components/TypingIndicator`,component:s,parameters:{layout:`centered`},tags:[`autodocs`]},d={},f={render:()=>l.jsxs(`div`,{className:`flex flex-col gap-2`,style:{width:`100%`,maxWidth:300},children:[l.jsx(`div`,{className:`mr-auto max-w-[85%] rounded-2xl rounded-bl-sm bg-muted px-4 py-2 text-sm`,children:`Let me think about that...`}),l.jsx(s,{})]})},p=[`Default`,`InContext`],d.parameters={...d.parameters,docs:{...d.parameters?.docs,source:{originalSource:`{}`,...d.parameters?.docs?.source}}},f.parameters={...f.parameters,docs:{...f.parameters?.docs,source:{originalSource:`{
+  render: () => (
+    <div className="flex flex-col gap-2" style={{ width: "100%", maxWidth: 300 }}>
+      <div className="mr-auto max-w-[85%] rounded-2xl rounded-bl-sm bg-muted px-4 py-2 text-sm">
+        Let me think about that...
+      </div>
+      <TypingIndicator />
+    </div>
+  ),
+}`,...f.parameters?.docs?.source}}}})))()}m();export{d as Default,f as InContext,p as __namedExportsOrder,u as default};

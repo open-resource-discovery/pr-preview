@@ -1,0 +1,7 @@
+import{n}from"./rolldown-runtime-tkvu1Uhr.js";import{a}from"./iframe-RegOdudb.js";import{t}from"./react-CfMYCKR_.js";import{n as r,t as i}from"./CodeEditor-DYNrg_v6.js";function e(n){let[a,t]=o.useState(l);return s.jsx(i,{value:a,onChange:t,defaultValue:l,minHeight:`350px`,...n})}var o,s,c,l,u,d,f,p;function m(){return(m=n((()=>{o=t(),r(),s=a(),c={title:`Components/CodeEditor`,component:i,parameters:{layout:`centered`},tags:[`autodocs`],decorators:[n=>s.jsx(`div`,{style:{width:`100%`,maxWidth:600,height:400},children:s.jsx(n,{})})]},l=JSON.stringify({name:`get_weather`,description:`Fetches current weather data for a given city.`,inputSchema:{type:`object`,properties:{city:{type:`string`,description:`City name`},units:{type:`string`,enum:[`metric`,`imperial`],default:`metric`}},required:[`city`]}},null,2),u={render:()=>s.jsx(e,{})},d={render:()=>s.jsx(e,{readOnly:!0})},f={render:()=>s.jsx(e,{showToolbar:!1})},p=[`Default`,`ReadOnly`,`NoToolbar`],u.parameters={...u.parameters,docs:{...u.parameters?.docs,source:{originalSource:`{
+  render: () => <ControlledEditor />,
+}`,...u.parameters?.docs?.source}}},d.parameters={...d.parameters,docs:{...d.parameters?.docs,source:{originalSource:`{
+  render: () => <ControlledEditor readOnly />,
+}`,...d.parameters?.docs?.source}}},f.parameters={...f.parameters,docs:{...f.parameters?.docs,source:{originalSource:`{
+  render: () => <ControlledEditor showToolbar={false} />,
+}`,...f.parameters?.docs?.source}}}})))()}m();export{u as Default,f as NoToolbar,d as ReadOnly,p as __namedExportsOrder,c as default};

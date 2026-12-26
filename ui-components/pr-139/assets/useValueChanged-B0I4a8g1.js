@@ -1,0 +1,1 @@
+import{n,o}from"./rolldown-runtime-tkvu1Uhr.js";import{t}from"./react-CfMYCKR_.js";import{i,n as a,r,t as e}from"./useIsoLayoutEffect-8d3JTAMc.js";function s(n,o){let t=c.useRef(n),r=i(o);a(()=>{t.current!==n&&r(t.current),t.current=n},[n,r])}var c;function l(){return(l=n((()=>{c=o(t(),1),e(),r()})))()}export{s as n,l as t};

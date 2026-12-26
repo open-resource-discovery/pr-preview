@@ -1,0 +1,1 @@
+import{n,o}from"./rolldown-runtime-tkvu1Uhr.js";import{t}from"./react-CfMYCKR_.js";function r(){return i.useContext(a)}var i,a;function e(){return(e=n((()=>{i=o(t(),1),a=i.createContext({disabled:!1})})))()}export{r as n,e as t};
