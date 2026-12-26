@@ -1,0 +1,152 @@
+{
+  "components": {
+    "metadata-ui-emptystate": {
+      "id": "metadata-ui-emptystate",
+      "path": "./stories/EmptyState.stories.tsx",
+      "name": "EmptyState",
+      "description": "A neutral shell for empty, no-results, and error-adjacent states. Every slot is\ncaller-supplied and renders only when provided; the component ships no default text.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "EmptyState",
+        "exportName": "EmptyState",
+        "filePath": "src/components/empty-state/index.ts",
+        "props": {
+          "icon": {
+            "name": "icon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Optional leading icon, rendered inside a bordered bubble.",
+            "defaultValue": null,
+            "parent": {
+              "name": "EmptyStateProps",
+              "fileName": "src/components/empty-state/EmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EmptyStateProps",
+                "fileName": "src/components/empty-state/EmptyState.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Primary message. Caller-provided (no default text).",
+            "defaultValue": null,
+            "parent": {
+              "name": "EmptyStateProps",
+              "fileName": "src/components/empty-state/EmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EmptyStateProps",
+                "fileName": "src/components/empty-state/EmptyState.tsx"
+              }
+            ]
+          },
+          "description": {
+            "name": "description",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Secondary explanatory text.",
+            "defaultValue": null,
+            "parent": {
+              "name": "EmptyStateProps",
+              "fileName": "src/components/empty-state/EmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EmptyStateProps",
+                "fileName": "src/components/empty-state/EmptyState.tsx"
+              }
+            ]
+          },
+          "actions": {
+            "name": "actions",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Action slot (e.g. one or more `Button`s).",
+            "defaultValue": null,
+            "parent": {
+              "name": "EmptyStateProps",
+              "fileName": "src/components/empty-state/EmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EmptyStateProps",
+                "fileName": "src/components/empty-state/EmptyState.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "icon": {
+          "name": "icon",
+          "description": "Optional leading icon, rendered inside a bordered bubble.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "Primary message. Caller-provided (no default text).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "description": {
+          "name": "description",
+          "description": "Secondary explanatory text.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "actions": {
+          "name": "actions",
+          "description": "Action slot (e.g. one or more `Button`s).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}
