@@ -1,0 +1,65 @@
+{
+  "components": {
+    "components-badge": {
+      "id": "components-badge",
+      "path": "./stories/Badge.stories.tsx",
+      "name": "Badge",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Badge",
+        "exportName": "Badge",
+        "filePath": "src/components/badge/index.ts",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "\"default\" | \"secondary\" | \"destructive\" | \"outline\" | \"success\" | \"warning\" | \"highlight\" | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "\"sm\" | \"default\" | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null
+          }
+        }
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "\"default\" | \"secondary\" | \"destructive\" | \"outline\" | \"success\" | \"warning\" | \"highlight\" | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "\"default\" | \"secondary\" | \"destructive\" | \"outline\" | \"success\" | \"warning\" | \"highlight\" | null | undefined"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "\"sm\" | \"default\" | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"default\" | null | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}
