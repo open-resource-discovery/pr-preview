@@ -1,0 +1,138 @@
+{
+  "components": {
+    "metadata-ui-breadcrumbs": {
+      "id": "metadata-ui-breadcrumbs",
+      "name": "Breadcrumbs",
+      "path": "./stories/Breadcrumbs.stories.tsx",
+      "import": "import { Breadcrumbs, ThemeRoot } from '@open-resource-discovery/ui-components';",
+      "stories": {
+        "metadata-ui-breadcrumbs--default": {
+          "id": "metadata-ui-breadcrumbs--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Breadcrumbs\n    label=\"Breadcrumb\"\n    items={[\n      { label: 'Products', href: '/products' },\n      { label: 'Customer Order', href: '/products/customer-order' },\n      { label: 'Order API' },\n    ]}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <Breadcrumbs",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Breadcrumb\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { label: 'Products', href: '/products' },\n      { label: 'Customer Order', href: '/products/customer-order' },\n      { label: 'Order API' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "metadata-ui-breadcrumbs--with-link-renderer": {
+          "id": "metadata-ui-breadcrumbs--with-link-renderer",
+          "name": "With Link Renderer",
+          "snippet": "const WithLinkRenderer = () => (\n  <Breadcrumbs\n    label=\"Breadcrumb\"\n    linkRender={(props) => <a href=\"#\" {...props} />}\n    items={[\n      { label: 'Landscapes', href: '#' },\n      { label: 'Canary', href: '#' },\n      { label: 'Overview' },\n    ]}\n  />\n);",
+          "template": [
+            "const WithLinkRenderer = () => (\n  <Breadcrumbs",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Breadcrumb\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "linkRender",
+              "text": "\n    linkRender={(props) => <a href=\"#\" {...props} />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { label: 'Landscapes', href: '#' },\n      { label: 'Canary', href: '#' },\n      { label: 'Overview' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "linkRender",
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "metadata-ui-breadcrumbs--collapsed": {
+          "id": "metadata-ui-breadcrumbs--collapsed",
+          "name": "Collapsed",
+          "snippet": "const Collapsed = () => (\n  <Breadcrumbs\n    label=\"Breadcrumb\"\n    maxItems={3}\n    collapseLabel=\"Show hidden levels\"\n    items={[\n      { label: 'Products', href: '#' },\n      { label: 'Sales', href: '#' },\n      { label: 'Customer Order', href: '#' },\n      { label: 'APIs', href: '#' },\n      { label: 'Order API' },\n    ]}\n  />\n);",
+          "template": [
+            "const Collapsed = () => (\n  <Breadcrumbs",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Breadcrumb\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxItems",
+              "text": "\n    maxItems={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "collapseLabel",
+              "text": "\n    collapseLabel=\"Show hidden levels\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { label: 'Products', href: '#' },\n      { label: 'Sales', href: '#' },\n      { label: 'Customer Order', href: '#' },\n      { label: 'APIs', href: '#' },\n      { label: 'Order API' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "maxItems",
+                "collapseLabel",
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "metadata-ui-breadcrumbs--dark-mode": {
+          "id": "metadata-ui-breadcrumbs--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => (\n  <ThemeRoot defaultTheme=\"dark\" style={{ padding: 24 }}>\n    <Breadcrumbs\n      label=\"Breadcrumb\"\n      items={[\n        { label: 'Products', href: '#' },\n        { label: 'Customer Order', href: '#' },\n        { label: 'Order API' },\n      ]}\n    />\n  </ThemeRoot>\n);",
+          "template": [
+            "const DarkMode = () => (\n  <ThemeRoot defaultTheme=\"dark\" style={{ padding: 24 }}>\n    <Breadcrumbs\n      label=\"Breadcrumb\"\n      items={[\n        { label: 'Products', href: '#' },\n        { label: 'Customer Order', href: '#' },\n        { label: 'Order API' },\n      ]}\n    />\n  </ThemeRoot>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

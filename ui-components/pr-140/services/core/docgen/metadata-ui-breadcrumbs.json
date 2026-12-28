@@ -1,0 +1,228 @@
+{
+  "components": {
+    "metadata-ui-breadcrumbs": {
+      "id": "metadata-ui-breadcrumbs",
+      "path": "./stories/Breadcrumbs.stories.tsx",
+      "name": "Breadcrumbs",
+      "description": "A semantic, responsive breadcrumb trail (`<nav>` → `<ol>`). The last item is rendered as the\ncurrent page (`aria-current=\"page\"`, non-navigational). Link items render through a caller-supplied\n{@link LinkRender} (Next.js / TanStack Router — no router dependency here) or a native `<a href>`.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Breadcrumbs",
+        "exportName": "Breadcrumbs",
+        "filePath": "src/components/breadcrumbs/index.ts",
+        "props": {
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "BreadcrumbItem[]",
+              "element": {
+                "name": "BreadcrumbItem"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BreadcrumbsProps",
+              "fileName": "src/components/breadcrumbs/Breadcrumbs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BreadcrumbsProps",
+                "fileName": "src/components/breadcrumbs/Breadcrumbs.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible name for the `<nav>` landmark. Required and caller-provided (no default text).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BreadcrumbsProps",
+              "fileName": "src/components/breadcrumbs/Breadcrumbs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BreadcrumbsProps",
+                "fileName": "src/components/breadcrumbs/Breadcrumbs.tsx"
+              }
+            ]
+          },
+          "separator": {
+            "name": "separator",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Separator rendered between items. Defaults to a chevron.",
+            "defaultValue": {
+              "value": "(\n  <svg\n    aria-hidden=\"true\"\n    viewBox=\"0 0 24 24\"\n    width=\"14\"\n    height=\"14\"\n    fill=\"none\"\n    stroke=\"currentColor\"\n    strokeWidth=\"2\"\n    strokeLinecap=\"round\"\n    strokeLinejoin=\"round\">\n    <path d=\"m9 18 6-6-6-6\" />\n  </svg>\n)"
+            },
+            "parent": {
+              "name": "BreadcrumbsProps",
+              "fileName": "src/components/breadcrumbs/Breadcrumbs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BreadcrumbsProps",
+                "fileName": "src/components/breadcrumbs/Breadcrumbs.tsx"
+              }
+            ]
+          },
+          "linkRender": {
+            "name": "linkRender",
+            "required": false,
+            "type": {
+              "name": "any"
+            },
+            "description": "Default link renderer for items without their own `render`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BreadcrumbsProps",
+              "fileName": "src/components/breadcrumbs/Breadcrumbs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BreadcrumbsProps",
+                "fileName": "src/components/breadcrumbs/Breadcrumbs.tsx"
+              }
+            ]
+          },
+          "maxItems": {
+            "name": "maxItems",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Collapse to the first item + the last `maxItems - 1` when the trail is longer. 0/undefined disables.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BreadcrumbsProps",
+              "fileName": "src/components/breadcrumbs/Breadcrumbs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BreadcrumbsProps",
+                "fileName": "src/components/breadcrumbs/Breadcrumbs.tsx"
+              }
+            ]
+          },
+          "collapseLabel": {
+            "name": "collapseLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label for the collapsed-items ellipsis.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BreadcrumbsProps",
+              "fileName": "src/components/breadcrumbs/Breadcrumbs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BreadcrumbsProps",
+                "fileName": "src/components/breadcrumbs/Breadcrumbs.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "items": {
+          "name": "items",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "BreadcrumbItem[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "BreadcrumbItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "BreadcrumbItem[]"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Accessible name for the `<nav>` landmark. Required and caller-provided (no default text).",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "separator": {
+          "name": "separator",
+          "description": "Separator rendered between items. Defaults to a chevron.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            },
+            "defaultValue": {
+              "summary": "element",
+              "detail": "(\n  <svg\n    aria-hidden=\"true\"\n    viewBox=\"0 0 24 24\"\n    width=\"14\"\n    height=\"14\"\n    fill=\"none\"\n    stroke=\"currentColor\"\n    strokeWidth=\"2\"\n    strokeLinecap=\"round\"\n    strokeLinejoin=\"round\">\n    <path d=\"m9 18 6-6-6-6\" />\n  </svg>\n)"
+            }
+          }
+        },
+        "linkRender": {
+          "name": "linkRender",
+          "description": "Default link renderer for items without their own `render`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "any"
+          },
+          "table": {
+            "type": {
+              "summary": "any"
+            }
+          }
+        },
+        "maxItems": {
+          "name": "maxItems",
+          "description": "Collapse to the first item + the last `maxItems - 1` when the trail is longer. 0/undefined disables.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "collapseLabel": {
+          "name": "collapseLabel",
+          "description": "Accessible label for the collapsed-items ellipsis.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

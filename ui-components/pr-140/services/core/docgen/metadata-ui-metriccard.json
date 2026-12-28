@@ -1,0 +1,185 @@
+{
+  "components": {
+    "metadata-ui-metriccard": {
+      "id": "metadata-ui-metriccard",
+      "path": "./stories/MetricCard.stories.tsx",
+      "name": "MetricCard",
+      "description": "A KPI tile presenting a label, value, optional detail, and an optional trend indicator.\nReuses the Card surface. The caller pre-formats `value` and `trend.value`; the component\nperforms no locale/number formatting.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MetricCard",
+        "exportName": "MetricCard",
+        "filePath": "src/components/metric-card/index.ts",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Metric name.",
+            "defaultValue": null,
+            "parent": {
+              "name": "MetricCardProps",
+              "fileName": "src/components/metric-card/MetricCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MetricCardProps",
+                "fileName": "src/components/metric-card/MetricCard.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Pre-formatted metric value (caller owns locale/number formatting).",
+            "defaultValue": null,
+            "parent": {
+              "name": "MetricCardProps",
+              "fileName": "src/components/metric-card/MetricCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MetricCardProps",
+                "fileName": "src/components/metric-card/MetricCard.tsx"
+              }
+            ]
+          },
+          "detail": {
+            "name": "detail",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Supplementary context shown beside the trend.",
+            "defaultValue": null,
+            "parent": {
+              "name": "MetricCardProps",
+              "fileName": "src/components/metric-card/MetricCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MetricCardProps",
+                "fileName": "src/components/metric-card/MetricCard.tsx"
+              }
+            ]
+          },
+          "trend": {
+            "name": "trend",
+            "required": false,
+            "type": {
+              "name": "MetricTrend"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MetricCardProps",
+              "fileName": "src/components/metric-card/MetricCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MetricCardProps",
+                "fileName": "src/components/metric-card/MetricCard.tsx"
+              }
+            ]
+          },
+          "icon": {
+            "name": "icon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Optional icon shown in the top-right corner.",
+            "defaultValue": null,
+            "parent": {
+              "name": "MetricCardProps",
+              "fileName": "src/components/metric-card/MetricCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MetricCardProps",
+                "fileName": "src/components/metric-card/MetricCard.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "Metric name.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "Pre-formatted metric value (caller owns locale/number formatting).",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "detail": {
+          "name": "detail",
+          "description": "Supplementary context shown beside the trend.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "trend": {
+          "name": "trend",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MetricTrend"
+          },
+          "table": {
+            "type": {
+              "summary": "MetricTrend"
+            }
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "description": "Optional icon shown in the top-right corner.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

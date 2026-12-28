@@ -1,0 +1,160 @@
+{
+  "components": {
+    "metadata-ui-metriccard": {
+      "id": "metadata-ui-metriccard",
+      "name": "MetricCard",
+      "path": "./stories/MetricCard.stories.tsx",
+      "import": "import { MetricCard, ThemeRoot } from '@open-resource-discovery/ui-components';",
+      "stories": {
+        "metadata-ui-metriccard--default": {
+          "id": "metadata-ui-metriccard--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <MetricCard\n    label=\"Compliance score\"\n    value=\"87%\"\n    detail=\"across 142 resources\"\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <MetricCard",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Compliance score\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"87%\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "detail",
+              "text": "\n    detail=\"across 142 resources\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "value",
+                "detail"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "metadata-ui-metriccard--trend-up": {
+          "id": "metadata-ui-metriccard--trend-up",
+          "name": "Trend Up",
+          "snippet": "const TrendUp = () => (\n  <MetricCard\n    label=\"Conformant resources\"\n    value=\"124\"\n    trend={{ direction: 'up', value: '+8', label: 'Up 8 since last crawl' }}\n    detail=\"vs. last crawl\"\n  />\n);",
+          "template": [
+            "const TrendUp = () => (\n  <MetricCard",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Conformant resources\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"124\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "trend",
+              "text": "\n    trend={{ direction: 'up', value: '+8', label: 'Up 8 since last crawl' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "detail",
+              "text": "\n    detail=\"vs. last crawl\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "value",
+                "trend",
+                "detail"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "metadata-ui-metriccard--trend-down": {
+          "id": "metadata-ui-metriccard--trend-down",
+          "name": "Trend Down",
+          "snippet": "const TrendDown = () => (\n  <MetricCard\n    label=\"Open violations\"\n    value=\"31\"\n    trend={{ direction: 'down', value: '-5', label: 'Down 5 since last crawl' }}\n    detail=\"vs. last crawl\"\n  />\n);",
+          "template": [
+            "const TrendDown = () => (\n  <MetricCard",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Open violations\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"31\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "trend",
+              "text": "\n    trend={{ direction: 'down', value: '-5', label: 'Down 5 since last crawl' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "detail",
+              "text": "\n    detail=\"vs. last crawl\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "value",
+                "trend",
+                "detail"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "metadata-ui-metriccard--grid": {
+          "id": "metadata-ui-metriccard--grid",
+          "name": "Grid",
+          "snippet": "const Grid = () => (\n  <div className=\"grid grid-cols-2 gap-4\" style={{ width: 520 }}>\n    <MetricCard label=\"Landscapes\" value=\"3\" />\n    <MetricCard label=\"Products\" value=\"42\" trend={{ direction: 'up', value: '+2' }} />\n    <MetricCard label=\"Compliance score\" value=\"87%\" detail=\"across 142 resources\" />\n    <MetricCard label=\"Open violations\" value=\"31\" trend={{ direction: 'down', value: '-5' }} />\n  </div>\n);",
+          "template": [
+            "const Grid = () => (\n  <div className=\"grid grid-cols-2 gap-4\" style={{ width: 520 }}>\n    <MetricCard label=\"Landscapes\" value=\"3\" />\n    <MetricCard label=\"Products\" value=\"42\" trend={{ direction: 'up', value: '+2' }} />\n    <MetricCard label=\"Compliance score\" value=\"87%\" detail=\"across 142 resources\" />\n    <MetricCard label=\"Open violations\" value=\"31\" trend={{ direction: 'down', value: '-5' }} />\n  </div>\n);"
+          ]
+        },
+        "metadata-ui-metriccard--dark-mode": {
+          "id": "metadata-ui-metriccard--dark-mode",
+          "name": "Dark Mode",
+          "snippet": "const DarkMode = () => (\n  <ThemeRoot defaultTheme=\"dark\" style={{ padding: 24 }}>\n    <div className=\"grid grid-cols-2 gap-4\" style={{ width: 520 }}>\n      <MetricCard label=\"Products\" value=\"42\" trend={{ direction: 'up', value: '+2' }} />\n      <MetricCard label=\"Open violations\" value=\"31\" trend={{ direction: 'down', value: '-5' }} />\n    </div>\n  </ThemeRoot>\n);",
+          "template": [
+            "const DarkMode = () => (\n  <ThemeRoot defaultTheme=\"dark\" style={{ padding: 24 }}>\n    <div className=\"grid grid-cols-2 gap-4\" style={{ width: 520 }}>\n      <MetricCard label=\"Products\" value=\"42\" trend={{ direction: 'up', value: '+2' }} />\n      <MetricCard label=\"Open violations\" value=\"31\" trend={{ direction: 'down', value: '-5' }} />\n    </div>\n  </ThemeRoot>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

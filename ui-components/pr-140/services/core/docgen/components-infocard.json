@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-infocard": {
+      "id": "components-infocard",
+      "path": "./stories/InfoCard.stories.tsx",
+      "name": "InfoCard",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "InfoCard",
+        "exportName": "InfoCard",
+        "filePath": "src/components/info-card/index.ts",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}
