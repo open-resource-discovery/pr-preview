@@ -1,0 +1,29 @@
+{
+  "components": {
+    "components-tooltip": {
+      "id": "components-tooltip",
+      "name": "Tooltip",
+      "path": "./stories/Tooltip.stories.tsx",
+      "import": "import { Button, Tooltip } from '@open-resource-discovery/ui-components';",
+      "stories": {
+        "components-tooltip--default": {
+          "id": "components-tooltip--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Tooltip.Provider>\n    <Tooltip.Root>\n      <Tooltip.Trigger>\n        <Button variant=\"outline\">Hover me</Button>\n      </Tooltip.Trigger>\n      <Tooltip.Portal>\n        <Tooltip.Positioner>\n          <Tooltip.Popup>\n            This is a tooltip\n            <Tooltip.Arrow />\n          </Tooltip.Popup>\n        </Tooltip.Positioner>\n      </Tooltip.Portal>\n    </Tooltip.Root>\n  </Tooltip.Provider>\n);",
+          "template": [
+            "const Default = () => (\n  <Tooltip.Provider>\n    <Tooltip.Root>\n      <Tooltip.Trigger>\n        <Button variant=\"outline\">Hover me</Button>\n      </Tooltip.Trigger>\n      <Tooltip.Portal>\n        <Tooltip.Positioner>\n          <Tooltip.Popup>\n            This is a tooltip\n            <Tooltip.Arrow />\n          </Tooltip.Popup>\n        </Tooltip.Positioner>\n      </Tooltip.Portal>\n    </Tooltip.Root>\n  </Tooltip.Provider>\n);"
+          ]
+        },
+        "components-tooltip--with-long-content": {
+          "id": "components-tooltip--with-long-content",
+          "name": "With Long Content",
+          "snippet": "const WithLongContent = () => (\n  <Tooltip.Provider>\n    <Tooltip.Root>\n      <Tooltip.Trigger>\n        <Button>Info</Button>\n      </Tooltip.Trigger>\n      <Tooltip.Portal>\n        <Tooltip.Positioner>\n          <Tooltip.Popup>\n            This tooltip has longer content to demonstrate wrapping behavior.\n          </Tooltip.Popup>\n        </Tooltip.Positioner>\n      </Tooltip.Portal>\n    </Tooltip.Root>\n  </Tooltip.Provider>\n);",
+          "template": [
+            "const WithLongContent = () => (\n  <Tooltip.Provider>\n    <Tooltip.Root>\n      <Tooltip.Trigger>\n        <Button>Info</Button>\n      </Tooltip.Trigger>\n      <Tooltip.Portal>\n        <Tooltip.Positioner>\n          <Tooltip.Popup>\n            This tooltip has longer content to demonstrate wrapping behavior.\n          </Tooltip.Popup>\n        </Tooltip.Positioner>\n      </Tooltip.Portal>\n    </Tooltip.Root>\n  </Tooltip.Provider>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

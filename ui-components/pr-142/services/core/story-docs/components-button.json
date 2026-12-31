@@ -1,0 +1,342 @@
+{
+  "components": {
+    "components-button": {
+      "id": "components-button",
+      "name": "Button",
+      "path": "./stories/Button.stories.tsx",
+      "import": "import { Button } from '@open-resource-discovery/ui-components';",
+      "stories": {
+        "components-button--default": {
+          "id": "components-button--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Button>Button</Button>;",
+          "template": [
+            "const Default = () => <Button",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Button"
+            },
+            "</Button>;"
+          ]
+        },
+        "components-button--destructive": {
+          "id": "components-button--destructive",
+          "name": "Destructive",
+          "snippet": "const Destructive = () => <Button variant=\"destructive\">Delete</Button>;",
+          "template": [
+            "const Destructive = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"destructive\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Delete"
+            },
+            "</Button>;"
+          ]
+        },
+        "components-button--outline": {
+          "id": "components-button--outline",
+          "name": "Outline",
+          "snippet": "const Outline = () => <Button variant=\"outline\">Outline</Button>;",
+          "template": [
+            "const Outline = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"outline\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Outline"
+            },
+            "</Button>;"
+          ]
+        },
+        "components-button--secondary": {
+          "id": "components-button--secondary",
+          "name": "Secondary",
+          "snippet": "const Secondary = () => <Button variant=\"secondary\">Secondary</Button>;",
+          "template": [
+            "const Secondary = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"secondary\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Secondary"
+            },
+            "</Button>;"
+          ]
+        },
+        "components-button--ghost": {
+          "id": "components-button--ghost",
+          "name": "Ghost",
+          "snippet": "const Ghost = () => <Button variant=\"ghost\">Ghost</Button>;",
+          "template": [
+            "const Ghost = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"ghost\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Ghost"
+            },
+            "</Button>;"
+          ]
+        },
+        "components-button--link": {
+          "id": "components-button--link",
+          "name": "Link",
+          "snippet": "const Link = () => <Button variant=\"link\">Link</Button>;",
+          "template": [
+            "const Link = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"link\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Link"
+            },
+            "</Button>;"
+          ]
+        },
+        "components-button--small": {
+          "id": "components-button--small",
+          "name": "Small",
+          "snippet": "const Small = () => <Button size=\"sm\">Small</Button>;",
+          "template": [
+            "const Small = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Small"
+            },
+            "</Button>;"
+          ]
+        },
+        "components-button--large": {
+          "id": "components-button--large",
+          "name": "Large",
+          "snippet": "const Large = () => <Button size=\"lg\">Large</Button>;",
+          "template": [
+            "const Large = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"lg\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Large"
+            },
+            "</Button>;"
+          ]
+        },
+        "components-button--icon": {
+          "id": "components-button--icon",
+          "name": "Icon",
+          "snippet": "const Icon = () => (\n  <Button size=\"icon\" variant=\"outline\">\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={16}\n      height={16}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={2}\n    >\n      <line x1={12} y1={5} x2={12} y2={19} />\n      <line x1={5} y1={12} x2={19} y2={12} />\n    </svg>\n  </Button>\n);",
+          "template": [
+            "const Icon = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"icon\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"outline\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={16}\n      height={16}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={2}\n    >\n      <line x1={12} y1={5} x2={12} y2={19} />\n      <line x1={5} y1={12} x2={19} y2={12} />\n    </svg>",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ]
+        },
+        "components-button--disabled": {
+          "id": "components-button--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => <Button disabled>Disabled</Button>;",
+          "template": [
+            "const Disabled = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Disabled"
+            },
+            "</Button>;"
+          ]
+        },
+        "components-button--all-variants": {
+          "id": "components-button--all-variants",
+          "name": "All Variants",
+          "snippet": "const AllVariants = () => (\n  <div className=\"flex flex-wrap gap-4\">\n    <Button variant=\"default\">Default</Button>\n    <Button variant=\"destructive\">Destructive</Button>\n    <Button variant=\"outline\">Outline</Button>\n    <Button variant=\"secondary\">Secondary</Button>\n    <Button variant=\"ghost\">Ghost</Button>\n    <Button variant=\"link\">Link</Button>\n  </div>\n);",
+          "template": [
+            "const AllVariants = () => (\n  <div className=\"flex flex-wrap gap-4\">\n    <Button variant=\"default\">Default</Button>\n    <Button variant=\"destructive\">Destructive</Button>\n    <Button variant=\"outline\">Outline</Button>\n    <Button variant=\"secondary\">Secondary</Button>\n    <Button variant=\"ghost\">Ghost</Button>\n    <Button variant=\"link\">Link</Button>\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

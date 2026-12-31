@@ -1,0 +1,45 @@
+{
+  "components": {
+    "components-dialog": {
+      "id": "components-dialog",
+      "name": "Dialog.Root",
+      "path": "./stories/Dialog.stories.tsx",
+      "import": "import { Button, Dialog, Field, Input, SimpleDialog, Textarea } from '@open-resource-discovery/ui-components';",
+      "stories": {
+        "components-dialog--default": {
+          "id": "components-dialog--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Dialog.Root>\n    <Dialog.Trigger render={<Button>Open dialog</Button>} />\n    <Dialog.Portal>\n      <Dialog.Backdrop />\n      <Dialog.Popup>\n        <Dialog.Title>Are you sure?</Dialog.Title>\n        <Dialog.Description>\n          This action cannot be undone. This will permanently delete the connection.\n        </Dialog.Description>\n        <div className=\"mt-6 flex justify-end gap-2\">\n          <Dialog.Close render={<Button variant=\"outline\">Cancel</Button>} />\n          <Dialog.Close render={<Button variant=\"destructive\">Delete</Button>} />\n        </div>\n      </Dialog.Popup>\n    </Dialog.Portal>\n  </Dialog.Root>\n);",
+          "template": [
+            "const Default = () => (\n  <Dialog.Root>\n    <Dialog.Trigger render={<Button>Open dialog</Button>} />\n    <Dialog.Portal>\n      <Dialog.Backdrop />\n      <Dialog.Popup>\n        <Dialog.Title>Are you sure?</Dialog.Title>\n        <Dialog.Description>\n          This action cannot be undone. This will permanently delete the connection.\n        </Dialog.Description>\n        <div className=\"mt-6 flex justify-end gap-2\">\n          <Dialog.Close render={<Button variant=\"outline\">Cancel</Button>} />\n          <Dialog.Close render={<Button variant=\"destructive\">Delete</Button>} />\n        </div>\n      </Dialog.Popup>\n    </Dialog.Portal>\n  </Dialog.Root>\n);"
+          ]
+        },
+        "components-dialog--with-form": {
+          "id": "components-dialog--with-form",
+          "name": "With Form",
+          "snippet": "const WithForm = () => (\n  <Dialog.Root>\n    <Dialog.Trigger render={<Button>Edit profile</Button>} />\n    <Dialog.Portal>\n      <Dialog.Backdrop />\n      <Dialog.Popup>\n        <Dialog.Title>Edit profile</Dialog.Title>\n        <Dialog.Description>Update your profile details and click save.</Dialog.Description>\n        <div className=\"mt-4 flex flex-col gap-4\">\n          <Field.Root>\n            <Field.Label>Name</Field.Label>\n            <Input defaultValue=\"Jane Doe\" />\n          </Field.Root>\n          <Field.Root>\n            <Field.Label>Bio</Field.Label>\n            <Textarea defaultValue=\"Building things on the open web.\" rows={3} />\n          </Field.Root>\n        </div>\n        <div className=\"mt-6 flex justify-end gap-2\">\n          <Dialog.Close render={<Button variant=\"outline\">Cancel</Button>} />\n          <Dialog.Close render={<Button>Save</Button>} />\n        </div>\n      </Dialog.Popup>\n    </Dialog.Portal>\n  </Dialog.Root>\n);",
+          "template": [
+            "const WithForm = () => (\n  <Dialog.Root>\n    <Dialog.Trigger render={<Button>Edit profile</Button>} />\n    <Dialog.Portal>\n      <Dialog.Backdrop />\n      <Dialog.Popup>\n        <Dialog.Title>Edit profile</Dialog.Title>\n        <Dialog.Description>Update your profile details and click save.</Dialog.Description>\n        <div className=\"mt-4 flex flex-col gap-4\">\n          <Field.Root>\n            <Field.Label>Name</Field.Label>\n            <Input defaultValue=\"Jane Doe\" />\n          </Field.Root>\n          <Field.Root>\n            <Field.Label>Bio</Field.Label>\n            <Textarea defaultValue=\"Building things on the open web.\" rows={3} />\n          </Field.Root>\n        </div>\n        <div className=\"mt-6 flex justify-end gap-2\">\n          <Dialog.Close render={<Button variant=\"outline\">Cancel</Button>} />\n          <Dialog.Close render={<Button>Save</Button>} />\n        </div>\n      </Dialog.Popup>\n    </Dialog.Portal>\n  </Dialog.Root>\n);"
+          ]
+        },
+        "components-dialog--simple": {
+          "id": "components-dialog--simple",
+          "name": "Simple",
+          "snippet": "const Simple = () => (\n  <SimpleDialog\n    trigger={<Button>Open simple</Button>}\n    title=\"Welcome\"\n    description=\"A SimpleDialog wraps the compound parts with a clean API.\"\n    footer={\n      <>\n        <Dialog.Close render={<Button variant=\"outline\">Cancel</Button>} />\n        <Dialog.Close render={<Button>Continue</Button>} />\n      </>\n    }\n  >\n    <p className=\"text-sm\">Anything you put inside renders in the body.</p>\n  </SimpleDialog>\n);",
+          "template": [
+            "const Simple = () => (\n  <SimpleDialog\n    trigger={<Button>Open simple</Button>}\n    title=\"Welcome\"\n    description=\"A SimpleDialog wraps the compound parts with a clean API.\"\n    footer={\n      <>\n        <Dialog.Close render={<Button variant=\"outline\">Cancel</Button>} />\n        <Dialog.Close render={<Button>Continue</Button>} />\n      </>\n    }\n  >\n    <p className=\"text-sm\">Anything you put inside renders in the body.</p>\n  </SimpleDialog>\n);"
+          ]
+        },
+        "components-dialog--simple-confirm": {
+          "id": "components-dialog--simple-confirm",
+          "name": "Simple Confirm",
+          "snippet": "const SimpleConfirm = () => (\n  <SimpleDialog\n    trigger={<Button variant=\"destructive\">Delete account</Button>}\n    title=\"Delete account?\"\n    description=\"This action is permanent. Your data will be unrecoverable.\"\n    footer={\n      <>\n        <Dialog.Close render={<Button variant=\"outline\">Cancel</Button>} />\n        <Dialog.Close render={<Button variant=\"destructive\">Delete</Button>} />\n      </>\n    }\n  />\n);",
+          "template": [
+            "const SimpleConfirm = () => (\n  <SimpleDialog\n    trigger={<Button variant=\"destructive\">Delete account</Button>}\n    title=\"Delete account?\"\n    description=\"This action is permanent. Your data will be unrecoverable.\"\n    footer={\n      <>\n        <Dialog.Close render={<Button variant=\"outline\">Cancel</Button>} />\n        <Dialog.Close render={<Button variant=\"destructive\">Delete</Button>} />\n      </>\n    }\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

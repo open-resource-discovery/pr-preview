@@ -1,0 +1,65 @@
+{
+  "components": {
+    "components-button": {
+      "id": "components-button",
+      "path": "./stories/Button.stories.tsx",
+      "name": "Button",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Button",
+        "exportName": "Button",
+        "filePath": "src/components/button/index.ts",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "\"link\" | \"default\" | \"secondary\" | \"destructive\" | \"outline\" | \"ghost\" | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "\"sm\" | \"default\" | \"lg\" | \"icon\" | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null
+          }
+        }
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "\"link\" | \"default\" | \"secondary\" | \"destructive\" | \"outline\" | \"ghost\" | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "\"link\" | \"default\" | \"secondary\" | \"destructive\" | \"outline\" | \"ghost\" | null | undefined"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "\"sm\" | \"default\" | \"lg\" | \"icon\" | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"default\" | \"lg\" | \"icon\" | null | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

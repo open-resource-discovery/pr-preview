@@ -1,0 +1,37 @@
+{
+  "components": {
+    "components-combobox": {
+      "id": "components-combobox",
+      "name": "Combobox.Root",
+      "path": "./stories/Combobox.stories.tsx",
+      "import": "import { Combobox, SimpleCombobox } from '@open-resource-discovery/ui-components';",
+      "stories": {
+        "components-combobox--default": {
+          "id": "components-combobox--default",
+          "name": "Default",
+          "snippet": "const Default = () => <ComboboxExample />;",
+          "template": [
+            "const Default = () => <ComboboxExample />;"
+          ]
+        },
+        "components-combobox--with-placeholder": {
+          "id": "components-combobox--with-placeholder",
+          "name": "With Placeholder",
+          "snippet": "const WithPlaceholder = () => (\n  <div style={{ width: \"100%\", maxWidth: 240 }}>\n    <Combobox.Root>\n      <Combobox.Input placeholder=\"Type to search...\" />\n      <Combobox.Portal>\n        <Combobox.Positioner>\n          <Combobox.Popup>\n            {fruits.map((fruit) => (\n              <Combobox.Item key={fruit} value={fruit}>\n                <Combobox.ItemIndicator />\n                {fruit}\n              </Combobox.Item>\n            ))}\n          </Combobox.Popup>\n        </Combobox.Positioner>\n      </Combobox.Portal>\n    </Combobox.Root>\n  </div>\n);",
+          "template": [
+            "const WithPlaceholder = () => (\n  <div style={{ width: \"100%\", maxWidth: 240 }}>\n    <Combobox.Root>\n      <Combobox.Input placeholder=\"Type to search...\" />\n      <Combobox.Portal>\n        <Combobox.Positioner>\n          <Combobox.Popup>\n            {fruits.map((fruit) => (\n              <Combobox.Item key={fruit} value={fruit}>\n                <Combobox.ItemIndicator />\n                {fruit}\n              </Combobox.Item>\n            ))}\n          </Combobox.Popup>\n        </Combobox.Positioner>\n      </Combobox.Portal>\n    </Combobox.Root>\n  </div>\n);"
+          ]
+        },
+        "components-combobox--simple": {
+          "id": "components-combobox--simple",
+          "name": "Simple",
+          "snippet": "const Simple = () => (\n  <div style={{ width: \"100%\", maxWidth: 240 }}>\n    <SimpleCombobox\n      items={fruitItems}\n      placeholder=\"Pick a fruit...\"\n      maxVisibleItems={5}\n    />\n  </div>\n);",
+          "template": [
+            "const Simple = () => (\n  <div style={{ width: \"100%\", maxWidth: 240 }}>\n    <SimpleCombobox\n      items={fruitItems}\n      placeholder=\"Pick a fruit...\"\n      maxVisibleItems={5}\n    />\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

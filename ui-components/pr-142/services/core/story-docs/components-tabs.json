@@ -1,0 +1,29 @@
+{
+  "components": {
+    "components-tabs": {
+      "id": "components-tabs",
+      "name": "Tabs.Root",
+      "path": "./stories/Tabs.stories.tsx",
+      "import": "import { Badge, Tabs } from '@open-resource-discovery/ui-components';",
+      "stories": {
+        "components-tabs--default": {
+          "id": "components-tabs--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <div style={{ width: \"100%\", maxWidth: 400 }}>\n    <Tabs.Root defaultValue=\"account\">\n      <Tabs.List>\n        <Tabs.Tab value=\"account\">Account</Tabs.Tab>\n        <Tabs.Tab value=\"password\">Password</Tabs.Tab>\n        <Tabs.Tab value=\"settings\">Settings</Tabs.Tab>\n      </Tabs.List>\n      <Tabs.Panel value=\"account\">\n        <p style={{ padding: '16px 0' }}>Manage your account settings and preferences.</p>\n      </Tabs.Panel>\n      <Tabs.Panel value=\"password\">\n        <p style={{ padding: '16px 0' }}>Change your password here.</p>\n      </Tabs.Panel>\n      <Tabs.Panel value=\"settings\">\n        <p style={{ padding: '16px 0' }}>Configure your application settings.</p>\n      </Tabs.Panel>\n    </Tabs.Root>\n  </div>\n);",
+          "template": [
+            "const Default = () => (\n  <div style={{ width: \"100%\", maxWidth: 400 }}>\n    <Tabs.Root defaultValue=\"account\">\n      <Tabs.List>\n        <Tabs.Tab value=\"account\">Account</Tabs.Tab>\n        <Tabs.Tab value=\"password\">Password</Tabs.Tab>\n        <Tabs.Tab value=\"settings\">Settings</Tabs.Tab>\n      </Tabs.List>\n      <Tabs.Panel value=\"account\">\n        <p style={{ padding: '16px 0' }}>Manage your account settings and preferences.</p>\n      </Tabs.Panel>\n      <Tabs.Panel value=\"password\">\n        <p style={{ padding: '16px 0' }}>Change your password here.</p>\n      </Tabs.Panel>\n      <Tabs.Panel value=\"settings\">\n        <p style={{ padding: '16px 0' }}>Configure your application settings.</p>\n      </Tabs.Panel>\n    </Tabs.Root>\n  </div>\n);"
+          ]
+        },
+        "components-tabs--with-badges": {
+          "id": "components-tabs--with-badges",
+          "name": "With Badges",
+          "snippet": "const WithBadges = () => (\n  <div style={{ width: \"100%\", maxWidth: 500 }}>\n    <Tabs.Root defaultValue=\"preview\">\n      <Tabs.List>\n        <Tabs.Tab value=\"preview\">Preview</Tabs.Tab>\n        <Tabs.Tab value=\"validation\">\n          Validation\n          <Badge variant=\"destructive\" size=\"sm\">3</Badge>\n        </Tabs.Tab>\n        <Tabs.Tab value=\"tools\">\n          Tools\n          <Badge variant=\"secondary\" size=\"sm\">5</Badge>\n        </Tabs.Tab>\n        <Tabs.Tab value=\"logs\">\n          HTTP Log\n          <Badge variant=\"outline\" size=\"sm\">12</Badge>\n        </Tabs.Tab>\n      </Tabs.List>\n      <Tabs.Panel value=\"preview\">\n        <p className=\"text-sm text-muted-foreground py-4\">Server card preview content.</p>\n      </Tabs.Panel>\n      <Tabs.Panel value=\"validation\">\n        <p className=\"text-sm text-muted-foreground py-4\">3 validation errors found.</p>\n      </Tabs.Panel>\n      <Tabs.Panel value=\"tools\">\n        <p className=\"text-sm text-muted-foreground py-4\">5 tools available.</p>\n      </Tabs.Panel>\n      <Tabs.Panel value=\"logs\">\n        <p className=\"text-sm text-muted-foreground py-4\">12 HTTP log entries.</p>\n      </Tabs.Panel>\n    </Tabs.Root>\n  </div>\n);",
+          "template": [
+            "const WithBadges = () => (\n  <div style={{ width: \"100%\", maxWidth: 500 }}>\n    <Tabs.Root defaultValue=\"preview\">\n      <Tabs.List>\n        <Tabs.Tab value=\"preview\">Preview</Tabs.Tab>\n        <Tabs.Tab value=\"validation\">\n          Validation\n          <Badge variant=\"destructive\" size=\"sm\">3</Badge>\n        </Tabs.Tab>\n        <Tabs.Tab value=\"tools\">\n          Tools\n          <Badge variant=\"secondary\" size=\"sm\">5</Badge>\n        </Tabs.Tab>\n        <Tabs.Tab value=\"logs\">\n          HTTP Log\n          <Badge variant=\"outline\" size=\"sm\">12</Badge>\n        </Tabs.Tab>\n      </Tabs.List>\n      <Tabs.Panel value=\"preview\">\n        <p className=\"text-sm text-muted-foreground py-4\">Server card preview content.</p>\n      </Tabs.Panel>\n      <Tabs.Panel value=\"validation\">\n        <p className=\"text-sm text-muted-foreground py-4\">3 validation errors found.</p>\n      </Tabs.Panel>\n      <Tabs.Panel value=\"tools\">\n        <p className=\"text-sm text-muted-foreground py-4\">5 tools available.</p>\n      </Tabs.Panel>\n      <Tabs.Panel value=\"logs\">\n        <p className=\"text-sm text-muted-foreground py-4\">12 HTTP log entries.</p>\n      </Tabs.Panel>\n    </Tabs.Root>\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

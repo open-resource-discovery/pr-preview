@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-input": {
+      "id": "components-input",
+      "path": "./stories/Input.stories.tsx",
+      "name": "Input",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Input",
+        "exportName": "Input",
+        "filePath": "src/components/input/index.ts",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

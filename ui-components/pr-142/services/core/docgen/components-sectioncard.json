@@ -1,0 +1,56 @@
+{
+  "components": {
+    "components-sectioncard": {
+      "id": "components-sectioncard",
+      "path": "./stories/SectionCard.stories.tsx",
+      "name": "SectionCard.Root",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SectionCard.Root",
+        "exportName": "SectionCard",
+        "filePath": "src/components/section-card/index.ts",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DOMAttributes",
+              "fileName": "node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "DOMAttributes",
+                "fileName": "node_modules/@types/react/index.d.ts"
+              },
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/section-card/SectionCard.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}
